@@ -11,13 +11,16 @@
 
 ## 这个插件解决什么问题
 
-OpenCode Desktop 2.5.1 自带多语言框架，但内置简体中文语言包并不完整，共有 **1,043 个界面键**在中文环境下会回退显示英文：
+OpenCode Desktop 2.5.1 自带多语言框架，但内置简体中文语言包并不完整，共有 **1,043 个界面键**在中文环境下会回退显示英文；常用的 `@pixelqubed/opencode-extension-manager` 1.3.1 自身中文表也仅覆盖 164/464 个键，插件管理器（已安装/发现/来源/设置/策略/报告等）及 OpenDock 插件目录元数据在中文环境下还存在大量英文残留：
 
-| 范围 | 缺失键数 | 典型场景 |
+| 范围 | 数量 | 典型场景 |
 | --- | ---: | --- |
 | 应用 `app` 语言包 | 504 | 自动化、模型收藏/速度/优惠、导航与标签页分组、设置项、密钥、额度用量、命令面板、通知、后台运行提示、桌面原生菜单等 |
 | 通用 `ui` 语言包 | 48 | 时间线活动、Code Mode 工具/模型调用、会话时间线通知、附件区、Markdown 媒体/代码块控制、MCP 应用占位、密钥卡片等 |
 | 11 个内置插件语言包 | 491 | `browser` 399、`pairing` 30、`microsoft-office` 20、`goal` 10、`btw` 9、`file` 7、`updater` 7、`review` 5、`terminal` 2、`mcp-app` 1、`sources` 1 |
+| 扩展管理器插件（`extension-manager`） | 300 | 已安装/发现页工具栏、筛选与排序、来源管理、版本策略、选项与设置表单、重启确认、报告、自关闭/卸载确认等全部缺失中文键 |
+| OpenDock 目录元数据 | 3,571 | 13 个分类、3,555 条插件简介、3 个精选标题（使插件管理器中的分类与卡片简介显示官方中文） |
+| 内嵌错误消息片段 | 43 | OpenDock 超时、来源不可达、HTTP/JSON/大小限制、配置与架构读取错误等（可嵌入已有中文模板中翻译） |
 
 此外语言包补充了 4 条运行时拼装/组合文案（如 `Loaded` + `tools`），并有意保留 20 条品牌名、设备型号和格式串为原文。
 
@@ -27,8 +30,8 @@ OpenCode Desktop 2.5.1 自带多语言框架，但内置简体中文语言包并
 
 ## 功能特性
 
-- **完整补全**：语言包收录全部 1,043 条缺失键 + 4 条组合文案；覆盖应用界面、通用 UI 组件、11 个内置插件及 Electron 主进程菜单。
-- **精确 + 模板匹配**：先按英文原文精确匹配，再按 `{{placeholder}}` 模板匹配并支持中英文占位符语序重排；不做模糊匹配。
+- **完整补全**：语言包收录 1,343 条界面键（应用 504 + 通用 UI 48 + 11 个内置插件 491 + 扩展管理器 300）+ 4 条组合文案 + 3,571 条 OpenDock 目录元数据 + 43 条内嵌错误片段；覆盖应用界面、通用 UI 组件、内置插件、扩展管理器（插件管理器）、插件目录卡片与 Electron 主进程菜单。
+- **精确 + 模板匹配**：先按英文原文精确匹配，再按 `{{placeholder}}` 模板匹配并支持中英文占位符语序重排；不做模糊匹配。模板匹配带字面覆盖率与 token 约束，避免把长段第三方插件简介误判为模板；错误/原因/名称等占位符支持嵌套翻译。
 - **动态界面支持**：通过 `MutationObserver` 监听文本节点、可翻译属性和 `<html lang>` 变化，启动时全量扫描一次，运行中持续翻译动态生成的弹窗、toast、tooltip 和列表项。
 - **未命中回退**：不在语言包中的文本、品牌名、模型名、用户输入原样保留，不产生空文本或乱码；不会覆盖应用已有的正确译文。
 - **仅简体中文生效**：门控 `document.documentElement.lang` 为 `zh-Hans` / `zh-CN` / `zh-SG` / `zh`；`en`、`ja`、`zh-Hant`（繁体）等语言下完全不处理 DOM，主进程菜单则通过 `oc_locale` Cookie 门控。
@@ -82,7 +85,7 @@ opencode plugin add opencode-zh-completion
 
 ### 启用验证
 
-重启后可在 **设置 → 实验** 页面看到原缺失文案已显示中文，例如 `模型收藏`、`新版 Code Mode 时间线`、`时间线中的媒体`、`新版提问界面`、`MCP 应用`、`模型角色`；侧边栏出现 `自动化`、`配对`。将语言切换为 English 后，被替换文案应恢复英文；切回简体中文后重新显示中文。你的会话标题、消息正文、代码块和文件名应保持原文。
+重启后可在 **设置 → 实验** 页面看到原缺失文案已显示中文，例如 `模型收藏`、`新版 Code Mode 时间线`、`时间线中的媒体`、`新版提问界面`、`MCP 应用`、`模型角色`；侧边栏出现 `自动化`、`配对`。在 **设置 → 扩展 → 插件管理器** 中，已安装页应显示 `重启 OpenCode`、`搜索已安装插件`、`全部状态`、`配置顺序`、`全局配置`、`已为所有项目配置`，发现页应显示中文分类与插件简介，来源弹窗、版本策略、设置与报告弹窗也应全部为中文。将语言切换为 English 后，被替换文案应恢复英文；切回简体中文后重新显示中文。你的会话标题、消息正文、代码块和文件名应保持原文。插件名称、`OpenCode`/`OpenDock`/`MCP`/`Git`/`npm` 等产品名，以及 `V2`/`V1 + V2` 等技术版本标记按惯例保留原文。
 
 ## 工作原理
 
@@ -91,7 +94,7 @@ opencode plugin add opencode-zh-completion
 1. **中文语言门控**：仅当 `document.documentElement.lang` 为简体中文时激活；繁体中文（`zh-Hant`）及其他语言完全不处理 DOM。
 2. **DOM 翻译**（`src/runtime/dom.cjs`）：启动时全量扫描并用 `MutationObserver` 监听文本节点、界面属性和 `<html lang>` 变化；翻译文本节点及可翻译属性；跳过受保护的用户内容区域。
 3. **主进程菜单翻译**（`src/runtime/native-menu.cjs`）：包装 Electron `Menu.buildFromTemplate`，按 `oc_locale` Cookie 判断语言，翻译内置浏览器右键菜单等原生菜单标签，保留 `role`、`click`、快捷键、`id` 和子菜单结构。
-4. **翻译匹配与回退**（`src/runtime/translator.cjs`）：按英文原文建立映射，依次尝试精确匹配 → `{{placeholder}}` 模板匹配（按占位符名称替换，支持语序变化）→ 未命中保持原文。
+4. **翻译匹配与回退**（`src/runtime/translator.cjs`）：按英文原文建立映射，依次尝试精确匹配 → `{{placeholder}}` 模板匹配（按占位符名称替换，支持语序变化；错误/名称类占位符支持嵌套翻译）→ 内嵌错误片段替换 → 未命中保持原文。短模板受字面覆盖率与 token 约束，不会误伤长段插件简介或用户内容。
 5. **语言切换还原**：记录被替换节点/属性的原文与译文；离开简体中文时还原英文原文，切回后重新翻译。
 6. **零侵入**：仅替换文本内容与可翻译属性，不改 DOM 结构、事件监听、组件状态、CSS 类名或布局，因此原有功能、交互和样式保持不变。
 
@@ -108,7 +111,7 @@ opencode-zh-completion/
 ├── config/
 │   └── opencode.plugins.example.json  配置示例
 ├── locales/
-│   └── zh-Hans.json                   完整语言包（1,043 条缺失条目 + 4 条组合文案）
+│   └── zh-Hans.json                   完整语言包（1,343 条界面键 + 3,571 条目录元数据 + 43 条错误片段 + 4 条组合文案）
 ├── src/
 │   ├── server.ts                      服务端插件入口（仅注册插件 id）
 │   └── runtime/
@@ -135,7 +138,7 @@ opencode-zh-completion/
 npm run build
 # 等价于：node scripts/build.cjs
 
-# 运行全部单元测试（16 项）
+# 运行全部单元测试（18 项）
 npm test
 # 等价于：node --test test/*.test.cjs
 ```
@@ -144,8 +147,9 @@ npm test
 
 测试覆盖：
 
-- 语言包 1,043 条键全部可被精确或模板翻译命中，占位符集合一致，无同源冲突；
-- 4 条组合文案补充与受保护区域校验；
+- 语言包 1,343 条键与 3,571 条目录元数据全部可被精确或模板翻译命中，占位符集合一致，无同源冲突；
+- 4 条组合文案、43 条内嵌错误片段、受保护区域校验；
+- 插件管理器界面（已安装/发现/来源/策略/设置等）、OpenDock 分类与简介、错误片段嵌套翻译，以及短模板不误伤长段英文简介的回归测试；
 - DOM 翻译、动态文本/属性更新、非中文不激活、`lang` 切换还原、用户内容保护；
 - 打包后的 `dist/gui-experimental.cjs` 可被 `gui-experimental` 入口求值并正常 `setup()`；
 - 主进程菜单翻译的简体中文门控、结构保留、语言切换与清理；
@@ -168,15 +172,26 @@ npm test
   "plugins": {
     "browser": {
       "external.reveal": { "en": "Show file in folder", "zh": "在文件夹中显示文件" }
+    },
+    "extension-manager": {
+      "browse.findInstalled": { "en": "Search installed plugins", "zh": "搜索已安装插件" }
     }
   },
+  "catalogue": {
+    "categories": { "Auth & Credentials": "认证与凭证" },
+    "descriptions": { "Plugin description...": "插件简介……" },
+    "titles": { "Extension Manager": "扩展管理器" }
+  },
+  "fragments": [
+    { "en": "{{source}} did not answer within {{seconds}} s.", "zh": "{{source}} 在 {{seconds}} 秒内没有响应。" }
+  ],
   "supplements": [
     { "en": "Loaded", "zh": "已加载", "reason": "..." }
   ]
 }
 ```
 
-新增或修正译文后执行 `npm run build` 重新生成 `dist/gui-experimental.cjs`，再运行 `npm test`。新增条目必须保持 `{{placeholder}}` 名称与英文原文一致且集合相同；同一英文原文不能对应多个不同中文译文；拆分/拼接文案放入 `supplements`。应用升级后新增的未译文案会自动按“未命中回退原文”处理，不影响正常使用。
+新增或修正译文后执行 `npm run build` 重新生成 `dist/gui-experimental.cjs`，再运行 `npm test`。新增条目必须保持 `{{placeholder}}` 名称与英文原文一致且集合相同；同一英文原文不能对应多个不同中文译文；拆分/拼接文案放入 `supplements`；可嵌入已有中文句子的英文错误使用 `fragments`；第三方目录元数据按英文原文放入 `catalogue`（按字面量精确匹配）。应用升级后新增的未译文案会自动按“未命中回退原文”处理，不影响正常使用。
 
 ## 打包与发布
 
@@ -197,7 +212,7 @@ npm test
 
 1. Fork 并创建分支；
 2. 修改 `locales/zh-Hans.json` 或 `src/runtime/`；
-3. 执行 `npm run build && npm test` 确保 16 项测试通过；
+3. 执行 `npm run build && npm test` 确保 18 项测试通过；
 4. 在 PR 中说明 OpenCode 版本、界面位置及变更内容。
 
 ## 许可证

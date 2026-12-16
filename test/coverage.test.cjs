@@ -34,6 +34,7 @@ test("language pack covers the full inventory with the expected counts", () => {
     terminal: 2,
     "mcp-app": 1,
     sources: 1,
+    "extension-manager": 300,
   })
 
   const appKeys = Object.keys(pack.app)
@@ -46,9 +47,13 @@ test("language pack covers the full inventory with the expected counts", () => {
   }
   assert.equal(
     appKeys.length + uiKeys.length + Object.values(pluginCounts).reduce((sum, count) => sum + count, 0),
-    1043,
+    1343,
   )
   assert.ok(Array.isArray(pack.supplements) && pack.supplements.length === 4)
+  assert.equal(Object.keys(pack.catalogue.categories).length, 13)
+  assert.equal(Object.keys(pack.catalogue.descriptions).length, 3555)
+  assert.equal(Object.keys(pack.catalogue.titles).length, 3)
+  assert.equal(pack.fragments.length, 43)
 })
 
 test("every entry has a source and translation with matching placeholders", () => {
@@ -58,6 +63,10 @@ test("every entry has a source and translation with matching placeholders", () =
     ...Object.entries(pack.plugins).flatMap(([plugin, messages]) =>
       Object.entries(messages).map(([key, value]) => ({ scope: `plugin:${plugin}`, key, value })),
     ),
+    ...Object.entries(pack.catalogue.categories).map(([en, zh]) => ({ scope: "catalogue:category", key: en, value: { en, zh } })),
+    ...Object.entries(pack.catalogue.descriptions).map(([en, zh]) => ({ scope: "catalogue:description", key: en, value: { en, zh } })),
+    ...Object.entries(pack.catalogue.titles).map(([en, zh]) => ({ scope: "catalogue:title", key: en, value: { en, zh } })),
+    ...pack.fragments.map((value, index) => ({ scope: "fragment", key: value.en || String(index), value })),
     ...(pack.supplements || []).map((value, index) => ({ scope: "supplement", key: value.reason || String(index), value })),
   ]
   for (const { scope, key, value } of all) {
@@ -71,12 +80,11 @@ test("every entry has a source and translation with matching placeholders", () =
 })
 
 test("language pack has no conflicting translations for the same English source", () => {
+  const { entriesOf } = require("../src/runtime/translator.cjs")
   const seen = new Map()
-  for (const messages of [pack.app, pack.ui, ...Object.values(pack.plugins)]) {
-    for (const [key, value] of Object.entries(messages)) {
-      if (!seen.has(value.en)) seen.set(value.en, { zh: value.zh, key })
-      else assert.equal(seen.get(value.en).zh, value.zh, `conflict for ${value.en} (${key})`)
-    }
+  for (const entry of entriesOf(pack)) {
+    if (!seen.has(entry.en)) seen.set(entry.en, { zh: entry.zh, key: entry.key })
+    else assert.equal(seen.get(entry.en).zh, entry.zh, `conflict for ${entry.en} (${entry.key})`)
   }
 })
 

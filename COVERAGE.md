@@ -9,7 +9,10 @@
 | 应用 `app` 语言包 | 504 | `locales/zh-Hans.json` → `app` | 自动化、模型收藏/速度/优惠、导航与标签页分组、设置项、密钥、额度用量、深链打开确认、桌面后台运行提示、命令面板、通知/任务栏徽标等 |
 | UI `ui` 语言包 | 48 | `locales/zh-Hans.json` → `ui` | 时间线活动（Code Mode 工具/模型调用/脚本）、会话时间线通知、提示词附件区、Markdown 媒体/代码块控制、MCP 应用占位、消息换行、密钥卡片与状态等 |
 | 内置插件（11 个） | 491 | `locales/zh-Hans.json` → `plugins` | 现有中文语言包完全缺少这些插件的词条，中文环境下原先全部显示英文 |
-| **合计** | **1,043** | — | 另有 4 条组合文案补充（见第 4 节） |
+| 扩展管理器插件（`extension-manager` 1.3.1） | 300 | `locales/zh-Hans.json` → `plugins["extension-manager"]` | 其自身中文表仅 164/464 键，补齐剩余 300 个键，覆盖插件管理器已安装/发现页、筛选排序、来源、策略、选项/设置、重启、报告、自关闭/卸载确认等 |
+| OpenDock 目录元数据 | 3,571 | `locales/zh-Hans.json` → `catalogue` | 13 个分类标签、3,555 条插件简介、3 个精选标题（使用 OpenDock 官方 `locale=zh` 译文并补充 20 条中文清理覆盖） |
+| 内嵌错误消息片段 | 43 | `locales/zh-Hans.json` → `fragments` | OpenDock/来源/HTTP/JSON/大小/配置/架构等错误句子，支持嵌入扩展管理器已有中文模板或组合错误中翻译 |
+| **合计** | **1,343 条界面键** | — | 另有 4 条组合文案补充、3,571 条目录元数据、43 条错误片段 |
 
 内置插件分项：
 
@@ -41,12 +44,20 @@
 
 1. **精确匹配**：运行时 DOM 中出现的英文整段文本（去除首尾空白后）在语言包中有精确译文时直接替换，保留原有前后空白。
 2. **模板匹配**：对包含 `{{name}}`、`{{count}}`、`{{date}}`、`{{time}}`、`{{provider}}` 等占位符的词条编译为锚定正则。运行时按占位符名回填译文，因此中英文语序不同也能正确翻译（例如 `Your sign-in will be removed and {{count}} providers from {{workspace}} will no longer be available.` → `你的登录将被移除，来自 {{workspace}} 的 {{count}} 个提供商将不再可用。`）。模板按字面文本长度优先，避免 `Every day at {{time}}` 被更宽泛的 `Every {{days}} at {{time}}` 抢先匹配。
+   - **短模板防误伤**：字面文本不足 24 字符且不含自由文本占位符的模板，必须满足字面覆盖率 ≥ 18%，且 `host`/`site` 占位符不得包含空白；防止 `{{active}} of {{count}}`、`{{event}} from {{server}}`、`Sign in to {{host}}` 等短模板误匹配长段插件简介并产生中英混杂文本。
+   - **嵌套占位符翻译**：`error`/`errors`/`reason`/`detail`/`message`/`name` 占位符的值会递归尝试翻译，使“中文模板 + 英文错误/插件名”组合（如 `部分来源未响应：OpenDock did not answer within 15 s.` 或 `More actions for Extension Manager`）整体显示中文。
 3. **未命中回退**：语言包未收录的文本返回“不处理”，DOM 保持应用渲染的原文；不使用模糊匹配、不拆分普通英文单词、不生成机器翻译。非中文语言环境完全不会执行替换；简体中文下未命中的新文案也按英文原文显示，不会出现空白或报错。
+3.1 **内嵌错误片段**：扩展管理器已有中文模板可能在 `{{error}}` 位置插入服务端英文错误（如 OpenDock 超时、来源不可达、HTTP 失败、JSON/目录格式错误）。`fragments` 中的模板以非锚定方式在文本中查找并替换这些错误句子；完整错误文本同样可整句精确匹配。
 4. **组合文案补充**：源码中少数界面将译文按标记拆成多个文本节点或与其他值拼接，额外在 `supplements` 中补充 4 条：
    - `Loaded` → `已加载`、`tools` → `工具`（`ui.timeline.codemode.loadedTools` 按占位符拆分后的前后片段）；
    - `All speeds · {{keys}}` → `所有速度 · {{keys}}`（模型收藏速度按钮的 `title`）；
    - `Searched tools {{query}}` → `已搜索工具 {{query}}`（Code Mode 搜索工具的 `aria-label`）。
 5. **有意保持不变的品牌/格式条目**：共 20 条，内容为品牌名、设备型号、格式串或 URL 示例，保持原样不替换：`Go`、`Flex`、`OpenCode Console`、`{{provider}} · {{account}}`、`×{{count}}`、`Samsung Galaxy S26`、`Samsung Galaxy A55`、`iPhone 18 Pro`、`iPhone SE`、`iPhone 16`、`iPhone 17 / 18 Max`、`iPhone 17e`、`Pixel 10`、`Pixel 9 Pro Fold`、`iPad / iPad Air 11″`、`iPad mini`、`iPad Pro 13`、`Surface Pro 10`、`/btw`、`https://computer.example.com`。
+6. **插件管理器与 OpenDock 目录补充说明**：
+   - 已安装/发现页的全部界面文案（按钮、筛选器、排序、分类、搜索占位符、状态标签、卡片操作提示、错误横幅）均来自 `extension-manager` 缺失中文键与 `fragments`；分类与插件简介来自 `catalogue` 的精确映射。
+   - 目录元数据覆盖 OpenDock 当前 `locale=zh` 返回的全部 3,853 个插件中的可译条目（3,555 条唯一英文简介；其余条目本身为中文或已含中文，另有 20 条双语/英文简介做了中文清理覆盖）。
+   - 产品/品牌专名（`OpenCode`、`OpenDock`、`MCP`、`Git`、`npm`、`TTFT` 等）、第三方插件名称（如 `Open Artifacts`、`Loop`、`Cursor Opencode Provider`）以及版本标记 `V2`、`V1 + V2` 按官方中文本地化惯例保留；插件管理器自身的 `Extension Manager` 卡片标题与本地 `Zh Completion` 卡片标题分别显示为“扩展管理器”“中文补全”。
+   - OpenDock 目录未来新增插件或修改英文简介时，若 `catalogue` 未命中则回退显示英文原文，不会误用模板或产生乱码；可重新生成 `catalogue.descriptions` 后构建发布。
 
 ## 3. 不翻译的内容（保护用户数据与原始功能）
 
@@ -74,4 +85,5 @@ DOM 层对以下区域及其子树不替换文本和属性，避免误翻聊天�
 1. **跨节点拆分文案**：若应用把一条英文文案按任意标记拆成多个文本节点且片段本身不在语言包中，DOM 层无法拼接匹配；目前已针对源码审计发现的已知拆分（Code Mode 工具加载标签）和拼接标签补充 `supplements`。后续版本如新增类似写法，可按同样方式追加条目。
 2. **Canvas / 伪元素 / 浏览器原生弹窗**：Canvas 绘制文本、CSS `content` 伪元素、系统原生文件选择框与系统对话框不在 DOM 文本节点范围内，不会翻译；内置浏览器的跨域 iframe/网页内容与 MCP 应用内部页面属于用户/第三方内容，不处理。
 3. **主进程菜单首帧时序**：主进程通过异步 Cookie 获取应用语言，插件启动后约 1.5 秒内刷新一次；极早期构建的菜单可能短暂保留英文，待下次菜单构建即恢复中文。主进程菜单中未收录语言包的标签保持原文。
-4. **版本适配**：语言包覆盖 OpenCode Desktop 2.5.1 的缺失键。应用升级后新增的键不会被猜测翻译，而是自动回退英文原文；可在 `locales/zh-Hans.json` 中按相同结构追加后执行构建脚本。
+4. **版本适配**：语言包覆盖 OpenCode Desktop 2.5.1 的缺失键与 `extension-manager` 1.3.1 缺失键。应用或扩展管理器升级后新增的键不会被猜测翻译，而是自动回退英文原文；可在 `locales/zh-Hans.json` 中按相同结构追加后执行构建脚本。
+5. **第三方插件内容**：插件详情页中从远程仓库加载的 README 正文、用户自定义来源返回的插件简介、插件名称/包标识符等属于第三方内容，不保证逐句翻译；OpenDock 官方目录中的分类与简介已按 `catalogue` 精确映射翻译。产品名、命令名、协议名、版本号等保留原文。

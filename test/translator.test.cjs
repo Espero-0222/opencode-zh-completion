@@ -10,14 +10,16 @@ const pack = JSON.parse(fs.readFileSync(path.join(__dirname, "..", "locales", "z
 const translator = createTranslator(pack)
 const entries = entriesOf(pack)
 
+const NESTED = new Set(["error", "errors", "reason", "detail", "message", "name"])
+
 function fillSamples(template) {
-  return template.replace(/\{\{\s*([^{}]+?)\s*\}\}/g, (_, name) => `[${name}]`)
+  return template.replace(/\{\{\s*([^{}]+?)\s*\}\}/g, (_, name) => (NESTED.has(name) ? "x-error" : "a"))
 }
 
 test("translates every static language-pack entry exactly", () => {
   let checked = 0
   for (const entry of entries) {
-    if (entry.en.includes("{{")) continue
+    if (!entry.literal && entry.en.includes("{{")) continue
     const result = translator.translate(entry.en)
     if (entry.en === entry.zh) {
       assert.equal(result, null, `unchanged brand text stays untouched: ${entry.en}`)
@@ -34,7 +36,7 @@ test("translates every static language-pack entry exactly", () => {
 test("translates every template language-pack entry with its runtime parameters", () => {
   let checked = 0
   for (const entry of entries) {
-    if (!entry.en.includes("{{")) continue
+    if (entry.literal || !entry.en.includes("{{")) continue
     const runtime = fillSamples(entry.en)
     const expected = fillSamples(entry.zh)
     if (entry.en === entry.zh) {
@@ -75,6 +77,60 @@ test("handles multiline templates and reorders parameters by placeholder name", 
     translator.translate("Your sign-in will be removed and 3 providers from Team will no longer be available."),
     "你的登录将被移除，来自 Team 的 3 个提供商将不再可用。",
   )
+})
+
+test("covers Plugin Manager UI strings, categories and OpenDock metadata", () => {
+  assert.equal(translator.translate("Configured for all projects"), "已为所有项目配置")
+  assert.equal(translator.translate("Search installed plugins"), "搜索已安装插件")
+  assert.equal(translator.translate("All statuses"), "全部状态")
+  assert.equal(translator.translate("Configuration order"), "配置顺序")
+  assert.equal(translator.translate("Global configuration"), "全局配置")
+  assert.equal(translator.translate("Restart OpenCode"), "重启 OpenCode")
+  assert.equal(translator.translate("This manager"), "当前管理器")
+  assert.equal(translator.translate("Desktop"), "桌面界面")
+  assert.equal(translator.translate("Auth & Credentials"), "认证与凭证")
+  assert.equal(translator.translate("UI & Themes"), "界面与主题")
+  assert.equal(translator.translate("Agent Orchestration"), "智能体编排")
+  assert.equal(translator.translate("Tools & Commands"), "工具与命令")
+  assert.equal(translator.translate("Model Providers"), "模型接入")
+  assert.equal(
+    translator.translate("Extension Manager for OpenCode V2 Desktop and TUI. Browse server plugins and OpenDock in the terminal. Install, update and configure plugins on Desktop."),
+    "OpenCode V2 桌面版和 TUI 的扩展管理器。在终端中浏览服务器插件和 OpenDock。在桌面上安装、更新和配置插件。",
+  )
+  assert.equal(
+    translator.translate("Lightweight agent orchestration plugin for OpenCode - a slimmed-down fork of oh-my-opencode"),
+    "OpenCode 的轻量级代理编排插件——oh-my-opencode 的精简版分支",
+  )
+  assert.equal(translator.translate("Extension Manager"), "扩展管理器")
+  assert.equal(translator.translate("Zh Completion"), "中文补全")
+  assert.equal(translator.translate("More actions for Extension Manager"), "扩展管理器的更多操作")
+  assert.equal(translator.translate("More actions for Oh My Opencode Slim"), "Oh My Opencode 精简版的更多操作")
+  assert.equal(translator.translate("More actions for Zh Completion"), "中文补全的更多操作")
+})
+
+test("translates embedded server error fragments without mangling unrelated descriptions", () => {
+  assert.equal(translator.translate("OpenDock did not answer within 15 s."), "OpenDock 在 15 秒内没有响应。")
+  assert.equal(
+    translator.translate("显示 6小时前 保存的副本：OpenDock did not answer within 15 s."),
+    "显示 6小时前 保存的副本：OpenDock 在 15 秒内没有响应。",
+  )
+  assert.equal(
+    translator.translate("Some sources did not answer: OpenDock did not answer within 15 s."),
+    "部分来源未响应：OpenDock 在 15 秒内没有响应。",
+  )
+  assert.equal(
+    translator.translate("OpenCode 服务器无响应，运行状态未知：OpenDock did not answer within 15 s."),
+    "OpenCode 服务器无响应，运行状态未知：OpenDock 在 15 秒内没有响应。",
+  )
+  // Previously short templates such as "{{active}} of {{count}}" and "{{event}} from {{server}}"
+  // matched long third-party descriptions and produced broken mixed Chinese/English text.
+  const prose = [
+    "A generic description with a slimmed-down fork of some-other-project for testing",
+    "Sign in to a Factory subscription from OpenCode or magpie",
+    "Rotate some web search and fetch providers",
+    "A third-party plugin on your own account — billing models in OpenCode and magpie",
+  ]
+  for (const text of prose) assert.equal(translator.translate(text), null, text)
 })
 
 test("only enables Simplified Chinese locales", () => {

@@ -1,6 +1,6 @@
 {
   "name": "opencode-zh-completion",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Simplified Chinese localization completion plugin for OpenCode Desktop 2.5.1: fills the missing app, UI and built-in plugin translations at runtime, with original-text fallback and non-Chinese isolation.",
   "license": "MIT",
   "author": "Espero-0222 (https://github.com/Espero-0222)",

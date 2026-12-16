@@ -2,6 +2,16 @@
 
 本项目遵循 [语义化版本](https://semver.org/lang/zh-CN/)。
 
+## [1.0.1] - 2026-12-16
+
+### 修复与补全
+
+- **插件管理器全量汉化**：补齐 `@pixelqubed/opencode-extension-manager` 1.3.1 中文表缺失的 300 个键（已安装/发现页、筛选排序、来源管理、版本策略、选项/设置、重启确认、插件报告、自关闭/卸载确认等）。
+- **OpenDock 目录元数据中文化**：新增 `catalogue` 语言包区，收录 13 个分类、3,555 条插件简介与 3 个精选标题（官方 `locale=zh` 译文 + 20 条中文清理覆盖），插件管理器卡片简介与分类不再显示大段英文。
+- **内嵌错误消息翻译**：新增 43 条 `fragments`，支持 OpenDock 超时、来源不可达、HTTP/JSON/大小限制、配置与架构读取等错误嵌入已有中文模板（如 `显示 6小时前 保存的副本：OpenDock 在 15 秒内没有响应。`）。
+- **模板误匹配修复**：为短模板增加字面覆盖率与 token 约束，修复 `{{active}} of {{count}}`、`{{event}} from {{server}}` 等模板误匹配长段插件简介、产生中英混杂文本的问题；错误/原因/名称占位符支持嵌套翻译。
+- **兼容性调整**：统一 `Desktop` 译文为“桌面界面”、`Required` 为“必填”；`moreFor` 等操作提示中的插件名可嵌套翻译；新增回归测试，测试总数 18 项。
+
 ## [1.0.0] - 2026-12-16
 
 首个公开版本，面向 **OpenCode Desktop 2.5.1（Windows / Electron）**。
@@ -34,4 +44,5 @@
 - 在 OpenCode Desktop 2.5.1 简体中文界面中实际重启验证：设置 → 实验页面及侧边栏缺失文案正确显示中文，用户会话标题等受保护内容保持原文。
 - `npm pack --dry-run` 文件清单校验通过。
 
+[1.0.1]: https://github.com/Espero-0222/opencode-zh-completion/releases/tag/v1.0.1
 [1.0.0]: https://github.com/Espero-0222/opencode-zh-completion/releases/tag/v1.0.0
