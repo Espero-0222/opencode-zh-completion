@@ -1,0 +1,60 @@
+{
+  "name": "opencode-zh-completion",
+  "version": "1.0.0",
+  "description": "Simplified Chinese localization completion plugin for OpenCode Desktop 2.5.1: fills the missing app, UI and built-in plugin translations at runtime, with original-text fallback and non-Chinese isolation.",
+  "license": "MIT",
+  "author": "Espero-0222 (https://github.com/Espero-0222)",
+  "homepage": "https://github.com/Espero-0222/opencode-zh-completion#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Espero-0222/opencode-zh-completion.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Espero-0222/opencode-zh-completion/issues"
+  },
+  "private": true,
+  "type": "module",
+  "keywords": [
+    "opencode",
+    "opencode-desktop",
+    "opencode-plugin",
+    "localization",
+    "i18n",
+    "chinese",
+    "zh-Hans",
+    "zh-CN"
+  ],
+  "exports": {
+    ".": "./src/server.ts",
+    "./gui-experimental": "./dist/gui-experimental.cjs",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "src",
+    "dist",
+    "locales",
+    "config",
+    "scripts",
+    "test",
+    "README.md",
+    "COVERAGE.md",
+    "PUBLISHING.md",
+    "CHANGELOG.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "opencode": ">=2.5.0"
+  },
+  "peerDependencies": {
+    "@opencode/plugin": ">=2.5.0"
+  },
+  "peerDependenciesMeta": {
+    "@opencode/plugin": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build.cjs",
+    "test": "node --test test/*.test.cjs"
+  }
+}

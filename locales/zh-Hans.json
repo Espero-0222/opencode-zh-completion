@@ -1,0 +1,4227 @@
+{
+  "locale": "zh-Hans",
+  "sourceLocale": "en",
+  "target": "OpenCode Desktop 2.5.1",
+  "app": {
+    "automations.title": {
+      "en": "Automations",
+      "zh": "自动化"
+    },
+    "automations.new": {
+      "en": "New automation",
+      "zh": "新建自动化"
+    },
+    "automations.search": {
+      "en": "Search",
+      "zh": "搜索"
+    },
+    "automations.status.active": {
+      "en": "Active",
+      "zh": "进行中"
+    },
+    "automations.status.paused": {
+      "en": "Paused",
+      "zh": "已暂停"
+    },
+    "automations.status.done": {
+      "en": "Completed",
+      "zh": "已完成"
+    },
+    "automations.status.expired": {
+      "en": "Expired",
+      "zh": "已过期"
+    },
+    "automations.status.failed": {
+      "en": "Paused after a failure",
+      "zh": "失败后暂停"
+    },
+    "automations.note.failed": {
+      "en": "Failed",
+      "zh": "失败"
+    },
+    "automations.note.live": {
+      "en": "Live",
+      "zh": "实时"
+    },
+    "automations.note.ended": {
+      "en": "Ended",
+      "zh": "已结束"
+    },
+    "automations.group.show": {
+      "en": "Show",
+      "zh": "显示"
+    },
+    "automations.group.hide": {
+      "en": "Hide",
+      "zh": "隐藏"
+    },
+    "automations.action.pause": {
+      "en": "Pause",
+      "zh": "暂停"
+    },
+    "automations.action.resume": {
+      "en": "Resume",
+      "zh": "恢复"
+    },
+    "automations.action.runNow": {
+      "en": "Run now",
+      "zh": "立即运行"
+    },
+    "automations.action.running": {
+      "en": "Running…",
+      "zh": "正在运行…"
+    },
+    "automations.status.running": {
+      "en": "Running",
+      "zh": "运行中"
+    },
+    "automations.trigger.at": {
+      "en": "Once, {{date}}",
+      "zh": "一次，{{date}}"
+    },
+    "automations.trigger.every": {
+      "en": "Every {{interval}}",
+      "zh": "每 {{interval}}"
+    },
+    "automations.trigger.daily": {
+      "en": "Every day at {{time}}",
+      "zh": "每天 {{time}}"
+    },
+    "automations.trigger.weekdays": {
+      "en": "Weekdays at {{time}}",
+      "zh": "工作日 {{time}}"
+    },
+    "automations.trigger.weekends": {
+      "en": "Weekends at {{time}}",
+      "zh": "周末 {{time}}"
+    },
+    "automations.trigger.days": {
+      "en": "Every {{days}} at {{time}}",
+      "zh": "每 {{days}} {{time}}"
+    },
+    "automations.trigger.hourly": {
+      "en": "Every hour at :{{minute}}",
+      "zh": "每小时第 :{{minute}} 分"
+    },
+    "automations.trigger.minutes": {
+      "en": "Every {{count}} minutes",
+      "zh": "每 {{count}} 分钟"
+    },
+    "automations.trigger.hours": {
+      "en": "Every {{count}} hours at :{{minute}}",
+      "zh": "每 {{count}} 小时的第 :{{minute}} 分"
+    },
+    "automations.trigger.event": {
+      "en": "{{event}} from {{server}}",
+      "zh": "来自 {{server}} 的 {{event}}"
+    },
+    "automations.when": {
+      "en": "When",
+      "zh": "触发条件"
+    },
+    "automations.do": {
+      "en": "Do",
+      "zh": "执行操作"
+    },
+    "automations.do.prompt": {
+      "en": "Sends a prompt to {{session}}",
+      "zh": "向 {{session}} 发送提示词"
+    },
+    "automations.session.unknown": {
+      "en": "another session",
+      "zh": "另一个会话"
+    },
+    "automations.do.subagent": {
+      "en": "Sends a prompt to a new {{agent}} subagent",
+      "zh": "向新的 {{agent}} 子代理发送提示词"
+    },
+    "automations.do.code": {
+      "en": "Runs a script and messages the session if it returns {{token}}",
+      "zh": "运行脚本，若返回 {{token}} 则通知会话"
+    },
+    "automations.do.codeHint": {
+      "en": "Wakes the creating session only when the code returns send.",
+      "zh": "仅当代码返回 send 时唤醒创建它的会话。"
+    },
+    "automations.do.shell": {
+      "en": "Runs a shell command",
+      "zh": "运行 shell 命令"
+    },
+    "automations.do.shellHint": {
+      "en": "Doesn’t wake a session.",
+      "zh": "不会唤醒会话。"
+    },
+    "automations.nextRun": {
+      "en": "next run {{time}}",
+      "zh": "下次运行 {{time}}"
+    },
+    "automations.lastRun": {
+      "en": "Last run",
+      "zh": "上次运行"
+    },
+    "automations.neverRun": {
+      "en": "Not yet",
+      "zh": "尚未运行"
+    },
+    "automations.runCount.one": {
+      "en": "{{count}} run",
+      "zh": "{{count}} 次运行"
+    },
+    "automations.runCount.other": {
+      "en": "{{count}} runs",
+      "zh": "{{count}} 次运行"
+    },
+    "automations.folder": {
+      "en": "Runs in",
+      "zh": "运行位置"
+    },
+    "automations.creator": {
+      "en": "Created by",
+      "zh": "创建者"
+    },
+    "automations.empty.title": {
+      "en": "No automations yet",
+      "zh": "还没有自动化"
+    },
+    "automations.empty.description": {
+      "en": "Describe a trigger and what should happen in a new session.",
+      "zh": "描述触发条件以及新会话中应执行的操作。"
+    },
+    "automations.example": {
+      "en": "Summarize open pull requests every weekday at 9 AM",
+      "zh": "每个工作日早上 9 点汇总开放的拉取请求"
+    },
+    "automations.loading": {
+      "en": "Loading automations…",
+      "zh": "正在加载自动化…"
+    },
+    "automations.failed": {
+      "en": "Couldn’t load automations.",
+      "zh": "无法加载自动化。"
+    },
+    "automations.empty.filtered": {
+      "en": "No automations match your search.",
+      "zh": "没有与搜索匹配的自动化。"
+    },
+    "automations.delete.title": {
+      "en": "Delete automation",
+      "zh": "删除自动化"
+    },
+    "automations.delete.confirm": {
+      "en": "Delete “{{name}}”? It will not fire again.",
+      "zh": "删除“{{name}}”？它将不再触发。"
+    },
+    "automations.delete.button": {
+      "en": "Delete",
+      "zh": "删除"
+    },
+    "automations.nextRunLabel": {
+      "en": "Next run",
+      "zh": "下次运行"
+    },
+    "automations.args": {
+      "en": "Arguments",
+      "zh": "参数"
+    },
+    "automations.argsHint": {
+      "en": "Passed to the script as input.args",
+      "zh": "作为 input.args 传递给脚本"
+    },
+    "automations.lastOutput": {
+      "en": "Last output",
+      "zh": "上次输出"
+    },
+    "automations.expires": {
+      "en": "Expires",
+      "zh": "过期时间"
+    },
+    "automations.copy": {
+      "en": "Copy",
+      "zh": "复制"
+    },
+    "automations.copied": {
+      "en": "Copied",
+      "zh": "已复制"
+    },
+    "automations.endedOn": {
+      "en": "Ended {{date}}",
+      "zh": "已于 {{date}} 结束"
+    },
+    "automations.lastRunFailed": {
+      "en": "Last run failed",
+      "zh": "上次运行失败"
+    },
+    "automations.action.fixInSession": {
+      "en": "Fix in session",
+      "zh": "在会话中修复"
+    },
+    "automations.placeholder": {
+      "en": "Summarize open PRs every weekday at 9 AM",
+      "zh": "每个工作日早上 9 点汇总开放的 PR"
+    },
+    "automations.empty.cta": {
+      "en": "Create an automation",
+      "zh": "创建自动化"
+    },
+    "automations.action": {
+      "en": "Action",
+      "zh": "操作"
+    },
+    "automations.fixPrompt": {
+      "en": "Fix the failing automation “{{name}}” ({{id}}).",
+      "zh": "修复失败的自动化“{{name}}”（{{id}}）。"
+    },
+    "automations.fixPromptWithError": {
+      "en": "Fix the failing automation “{{name}}” ({{id}}).\n\nError:\n{{error}}",
+      "zh": "修复失败的自动化“{{name}}”（{{id}}）。\n\n错误：\n{{error}}"
+    },
+    "desktop.cameraUsage": {
+      "en": "OpenCode lets websites you allow in the browser pane use your camera.",
+      "zh": "OpenCode 允许你在浏览器面板中授权的网站使用你的摄像头。"
+    },
+    "desktop.backgroundNotice.message": {
+      "en": "OpenCode keeps running in the background",
+      "zh": "OpenCode 将在后台继续运行"
+    },
+    "desktop.backgroundNotice.detail": {
+      "en": "Your sessions, terminals and MCP servers keep going after you quit. You can change this anytime in Settings > General.",
+      "zh": "退出后，你的会话、终端和 MCP 服务器仍会继续运行。你可以随时在“设置 > 通用”中更改此行为。"
+    },
+    "desktop.backgroundNotice.quit": {
+      "en": "Quit",
+      "zh": "退出"
+    },
+    "desktop.backgroundNotice.openSettings": {
+      "en": "Open Settings",
+      "zh": "打开设置"
+    },
+    "command.settings.openWindow": {
+      "en": "Open settings in new window",
+      "zh": "在新窗口中打开设置"
+    },
+    "command.session.next.attention": {
+      "en": "Next needs you",
+      "zh": "下一个需要你处理的会话"
+    },
+    "command.model.speed.cycle": {
+      "en": "Cycle model speed",
+      "zh": "切换模型速度"
+    },
+    "command.model.speed.cycle.description": {
+      "en": "Switch to the next model speed",
+      "zh": "切换到下一个模型速度"
+    },
+    "command.model.speed.fast": {
+      "en": "Toggle fast speed",
+      "zh": "切换快速模式"
+    },
+    "command.model.speed.fast.description": {
+      "en": "Turn the model's fast speed on or off",
+      "zh": "开启或关闭模型的快速模式"
+    },
+    "composer.speed.standard": {
+      "en": "standard",
+      "zh": "标准"
+    },
+    "command.prompt.stop": {
+      "en": "Stop session",
+      "zh": "停止会话"
+    },
+    "command.session.archive": {
+      "en": "Archive session",
+      "zh": "归档会话"
+    },
+    "command.session.unarchive": {
+      "en": "Unarchive session",
+      "zh": "取消归档会话"
+    },
+    "command.session.rename.description": {
+      "en": "Rename the session, or generate a new title when run without one",
+      "zh": "重命名会话，不提供名称时生成新标题"
+    },
+    "command.session.title.generate": {
+      "en": "Generate session title",
+      "zh": "生成会话标题"
+    },
+    "command.session.title.generate.description": {
+      "en": "Generate a new title from the conversation so far",
+      "zh": "根据目前的对话生成新标题"
+    },
+    "dialog.model.group.free": {
+      "en": "Free",
+      "zh": "免费"
+    },
+    "dialog.model.plan.go": {
+      "en": "Go",
+      "zh": "Go"
+    },
+    "dialog.model.account.title": {
+      "en": "{{provider}} · {{account}}",
+      "zh": "{{provider}} · {{account}}"
+    },
+    "dialog.model.account.manage": {
+      "en": "Manage accounts",
+      "zh": "管理账户"
+    },
+    "dialog.provider.accounts.signOutIdentity": {
+      "en": "Sign out of {{identity}} everywhere?",
+      "zh": "在所有位置退出 {{identity}}？"
+    },
+    "provider.connect.console.start.title": {
+      "en": "Connect OpenCode",
+      "zh": "连接 OpenCode"
+    },
+    "provider.connect.console.start.description": {
+      "en": "Use your Go subscription, your Console workspace's models, or OpenCode's free models.",
+      "zh": "使用你的 Go 订阅、Console 工作区的模型或 OpenCode 的免费模型。"
+    },
+    "provider.connect.console.start.signIn": {
+      "en": "Sign in with OpenCode",
+      "zh": "使用 OpenCode 登录"
+    },
+    "provider.connect.console.start.apiKey": {
+      "en": "Use an API key instead",
+      "zh": "改用 API 密钥"
+    },
+    "provider.connect.console.key.label": {
+      "en": "OpenCode API key",
+      "zh": "OpenCode API 密钥"
+    },
+    "provider.connect.console.key.console": {
+      "en": "Open Console",
+      "zh": "打开 Console"
+    },
+    "provider.connect.console.key.signIn": {
+      "en": "Sign in instead",
+      "zh": "改为登录"
+    },
+    "provider.connect.console.openBrowserAgain": {
+      "en": "Open browser again",
+      "zh": "再次打开浏览器"
+    },
+    "provider.connect.models.search": {
+      "en": "Search {{provider}} models",
+      "zh": "搜索 {{provider}} 模型"
+    },
+    "provider.connect.chatgptUsageLimit.workspaceDescription": {
+      "en": "You've reached your workspace's limit for using your ChatGPT plan in other apps. Copy a message below to ask your workspace admin for increased usage limits.",
+      "zh": "你在其他应用中使用 ChatGPT 套餐的额度已达到工作区上限。请复制下方消息，向工作区管理员申请提高使用额度。"
+    },
+    "provider.connect.chatgptUsageLimit.copyRequest": {
+      "en": "Copy request for admin",
+      "zh": "复制给管理员的请求"
+    },
+    "provider.connect.chatgptUsageLimit.requestCopied": {
+      "en": "Request copied. Send it to your workspace admin.",
+      "zh": "请求已复制。请将其发送给工作区管理员。"
+    },
+    "provider.connect.chatgptUsageLimit.requestCopyFailed": {
+      "en": "Couldn't copy. Send this to your workspace admin:",
+      "zh": "无法复制。请将以下内容发送给工作区管理员："
+    },
+    "provider.connect.chatgptUsageLimit.request": {
+      "en": "I've reached the limit for using my ChatGPT plan in OpenCode. Could you increase our workspace's usage limits so I can continue?\n\nGo to admin.openai.com → Workspace → Usage limits. Thank you!",
+      "zh": "我在 OpenCode 中使用 ChatGPT 套餐的额度已达上限。能否提高我们工作区的使用额度，让我可以继续使用？\n\n请前往 admin.openai.com → 工作区 → 使用额度。谢谢！"
+    },
+    "model.presets.label": {
+      "en": "Favorite models",
+      "zh": "常用模型"
+    },
+    "model.presets.all": {
+      "en": "All models",
+      "zh": "所有模型"
+    },
+    "model.presets.view": {
+      "en": "Show",
+      "zh": "显示"
+    },
+    "model.presets.account.console": {
+      "en": "OpenCode Console",
+      "zh": "OpenCode Console"
+    },
+    "model.presets.account.free": {
+      "en": "OpenCode Free",
+      "zh": "OpenCode 免费"
+    },
+    "model.presets.count.one": {
+      "en": "{{count}} model",
+      "zh": "{{count}} 个模型"
+    },
+    "model.presets.count.other": {
+      "en": "{{count}} models",
+      "zh": "{{count}} 个模型"
+    },
+    "model.presets.view.presets": {
+      "en": "Favorites",
+      "zh": "收藏"
+    },
+    "model.presets.view.all": {
+      "en": "All",
+      "zh": "全部"
+    },
+    "model.presets.searchAll": {
+      "en": "Search all models",
+      "zh": "搜索所有模型"
+    },
+    "model.presets.hint.all": {
+      "en": "all models",
+      "zh": "所有模型"
+    },
+    "model.presets.hint.presets": {
+      "en": "favorites",
+      "zh": "收藏"
+    },
+    "model.presets.hint.favorite": {
+      "en": "favorite",
+      "zh": "收藏"
+    },
+    "model.presets.hint.unfavorite": {
+      "en": "unfavorite",
+      "zh": "取消收藏"
+    },
+    "model.presets.favorite": {
+      "en": "Add to favorites",
+      "zh": "添加到收藏"
+    },
+    "model.presets.unfavorite": {
+      "en": "Remove from favorites",
+      "zh": "从收藏中移除"
+    },
+    "model.presets.speed": {
+      "en": "Speed",
+      "zh": "速度"
+    },
+    "model.presets.speeds": {
+      "en": "All speeds",
+      "zh": "所有速度"
+    },
+    "model.presets.speeds.title": {
+      "en": "Speed · {{model}}",
+      "zh": "速度 · {{model}}"
+    },
+    "model.presets.speeds.footnote": {
+      "en": "Prices compared with Standard",
+      "zh": "价格相对于标准速度"
+    },
+    "model.presets.speeds.note": {
+      "en": "Fast and Flex are now speeds of each model, not models of their own. Pick a model, then",
+      "zh": "Fast 和 Flex 现在是各模型的速度选项，不再是独立模型。请选择一个模型，然后"
+    },
+    "model.presets.speeds.found.one": {
+      "en": "{{count}} model offers {{speed}}. It's on for each one below.",
+      "zh": "{{count}} 个模型提供 {{speed}}。下方会为每个模型开启。"
+    },
+    "model.presets.speeds.found.other": {
+      "en": "{{count}} models offer {{speed}}. It's on for each one below.",
+      "zh": "{{count}} 个模型提供 {{speed}}。下方会为每个模型开启。"
+    },
+    "model.presets.speeds.none": {
+      "en": "No model here offers {{speed}}.",
+      "zh": "这里没有模型提供 {{speed}}。"
+    },
+    "model.presets.offers": {
+      "en": "On offer",
+      "zh": "优惠"
+    },
+    "model.presets.offers.free.one": {
+      "en": "{{count}} model is free",
+      "zh": "{{count}} 个模型免费"
+    },
+    "model.presets.offers.free.other": {
+      "en": "{{count}} models are free",
+      "zh": "{{count}} 个模型免费"
+    },
+    "model.presets.offers.any.one": {
+      "en": "{{count}} model is on offer",
+      "zh": "{{count}} 个模型有优惠"
+    },
+    "model.presets.offers.any.other": {
+      "en": "{{count}} models are on offer",
+      "zh": "{{count}} 个模型有优惠"
+    },
+    "model.presets.offers.none": {
+      "en": "Nothing is on offer right now.",
+      "zh": "目前没有优惠。"
+    },
+    "model.presets.offer.free": {
+      "en": "Free",
+      "zh": "免费"
+    },
+    "model.presets.offer.freeUntil": {
+      "en": "Free until {{date}}",
+      "zh": "{{date}} 前免费"
+    },
+    "model.presets.offer.off": {
+      "en": "{{percent}}% off",
+      "zh": "优惠 {{percent}}%"
+    },
+    "model.presets.offer.offUntil": {
+      "en": "{{percent}}% off until {{date}}",
+      "zh": "{{date}} 前优惠 {{percent}}%"
+    },
+    "model.presets.effort": {
+      "en": "Effort",
+      "zh": "思考强度"
+    },
+    "model.presets.switch": {
+      "en": "Switch to favorite {{number}}",
+      "zh": "切换到收藏 {{number}}"
+    },
+    "model.presets.switch.description": {
+      "en": "Use favorite {{number}} at the effort and speed saved with it",
+      "zh": "以收藏中保存的思考强度和速度使用收藏 {{number}}"
+    },
+    "model.presets.hint.effort": {
+      "en": "effort",
+      "zh": "思考强度"
+    },
+    "model.presets.hint.speed": {
+      "en": "speed",
+      "zh": "速度"
+    },
+    "model.presets.hint.use": {
+      "en": "use",
+      "zh": "使用"
+    },
+    "model.presets.hint.done": {
+      "en": "done",
+      "zh": "完成"
+    },
+    "model.speed.standard": {
+      "en": "Standard",
+      "zh": "标准"
+    },
+    "model.speed.fast": {
+      "en": "Fast",
+      "zh": "快速"
+    },
+    "model.speed.priority": {
+      "en": "Priority",
+      "zh": "优先"
+    },
+    "model.speed.ultrafast": {
+      "en": "Ultrafast",
+      "zh": "极速"
+    },
+    "model.speed.flex": {
+      "en": "Flex",
+      "zh": "Flex"
+    },
+    "model.speed.standby": {
+      "en": "Standby",
+      "zh": "待机"
+    },
+    "model.speed.slower": {
+      "en": "Slower, cheaper",
+      "zh": "更慢、更便宜"
+    },
+    "model.speed.normal": {
+      "en": "Normal speed",
+      "zh": "正常速度"
+    },
+    "model.speed.faster": {
+      "en": "Faster",
+      "zh": "更快"
+    },
+    "model.speed.fastest": {
+      "en": "Fastest",
+      "zh": "最快"
+    },
+    "dialog.fork.full": {
+      "en": "Full session",
+      "zh": "完整会话"
+    },
+    "dialog.directory.breadcrumbs": {
+      "en": "Folder path",
+      "zh": "文件夹路径"
+    },
+    "dialog.directory.moreProjects": {
+      "en": "More projects",
+      "zh": "更多项目"
+    },
+    "server.menu.hide": {
+      "en": "Hide",
+      "zh": "隐藏"
+    },
+    "server.menu.show": {
+      "en": "Show",
+      "zh": "显示"
+    },
+    "settings.servers.hidden": {
+      "en": "Hidden",
+      "zh": "已隐藏"
+    },
+    "toast.session.regenerateTitle.failed.title": {
+      "en": "Failed to regenerate title",
+      "zh": "重新生成标题失败"
+    },
+    "toast.session.regenerateTitle.failed.description": {
+      "en": "An error occurred while regenerating the session title",
+      "zh": "重新生成会话标题时出错"
+    },
+    "toast.session.regenerateTitle.unchanged.title": {
+      "en": "Title unchanged",
+      "zh": "标题未更改"
+    },
+    "toast.session.regenerateTitle.unchanged.description": {
+      "en": "Could not generate a new title for this session",
+      "zh": "无法为此会话生成新标题"
+    },
+    "notification.taskbar.badge.one": {
+      "en": "{{count}} session needs you",
+      "zh": "{{count}} 个会话需要你处理"
+    },
+    "notification.taskbar.badge.other": {
+      "en": "{{count}} sessions need you",
+      "zh": "{{count}} 个会话需要你处理"
+    },
+    "home.sessions.openInBackground": {
+      "en": "Open in background",
+      "zh": "在后台打开"
+    },
+    "session.queue.quotes.one": {
+      "en": "{{count}} quote",
+      "zh": "{{count}} 条引用"
+    },
+    "session.queue.quotes.other": {
+      "en": "{{count}} quotes",
+      "zh": "{{count}} 条引用"
+    },
+    "session.queue.moreQuotes.one": {
+      "en": "+{{count}} quote",
+      "zh": "+{{count}} 条引用"
+    },
+    "session.queue.moreQuotes.other": {
+      "en": "+{{count}} quotes",
+      "zh": "+{{count}} 条引用"
+    },
+    "session.question.number": {
+      "en": "Question {{number}}",
+      "zh": "问题 {{number}}"
+    },
+    "session.question.problem.required": {
+      "en": "Answer this question to continue",
+      "zh": "回答此问题以继续"
+    },
+    "session.question.problem.min.one": {
+      "en": "Choose at least {{count}} answer",
+      "zh": "至少选择 {{count}} 个答案"
+    },
+    "session.question.problem.min.other": {
+      "en": "Choose at least {{count}} answers",
+      "zh": "至少选择 {{count}} 个答案"
+    },
+    "session.question.problem.max.one": {
+      "en": "Choose at most {{count}} answer",
+      "zh": "最多选择 {{count}} 个答案"
+    },
+    "session.question.problem.max.other": {
+      "en": "Choose at most {{count}} answers",
+      "zh": "最多选择 {{count}} 个答案"
+    },
+    "session.new.project.other.search": {
+      "en": "Search other projects",
+      "zh": "搜索其他项目"
+    },
+    "project.start.reconnect": {
+      "en": "Reconnect",
+      "zh": "重新连接"
+    },
+    "session.new.workspace.useMainCheckout": {
+      "en": "Use main checkout",
+      "zh": "使用主检出"
+    },
+    "common.regenerateTitle": {
+      "en": "Regenerate title",
+      "zh": "重新生成标题"
+    },
+    "sidebar.inbox.working.placement": {
+      "en": "Working sessions",
+      "zh": "工作中的会话"
+    },
+    "sidebar.inbox.working.shelf": {
+      "en": "Pinned to the bottom",
+      "zh": "固定到底部"
+    },
+    "sidebar.inbox.working.inline": {
+      "en": "Above archived",
+      "zh": "位于已归档会话上方"
+    },
+    "sidebar.inbox.section.drafts": {
+      "en": "Drafts",
+      "zh": "草稿"
+    },
+    "sidebar.inbox.discardDraft": {
+      "en": "Discard draft",
+      "zh": "丢弃草稿"
+    },
+    "settings.experimental.row.newCodeModeTimeline.title": {
+      "en": "New Code Mode timeline",
+      "zh": "新版 Code Mode 时间线"
+    },
+    "settings.experimental.row.newCodeModeTimeline.description": {
+      "en": "Flatten Code Mode scripts into native timeline rows when New timeline is enabled",
+      "zh": "启用新版时间线时，将 Code Mode 脚本展开为原生时间线行"
+    },
+    "settings.experimental.row.transcriptMedia.title": {
+      "en": "Media in the timeline",
+      "zh": "时间线中的媒体"
+    },
+    "settings.experimental.row.transcriptMedia.description": {
+      "en": "Show the images, video and audio a reply names, under the line that names them",
+      "zh": "在提及图片、视频和音频的行下方显示这些媒体"
+    },
+    "settings.experimental.row.modelPresets.title": {
+      "en": "Model favorites",
+      "zh": "模型收藏"
+    },
+    "settings.experimental.row.modelPresets.description": {
+      "en": "Switch model, effort and speed from one menu of favorites, grouped by who you pay",
+      "zh": "在一个按付费来源分组的收藏菜单中切换模型、思考强度和速度"
+    },
+    "settings.experimental.row.questionComposer.title": {
+      "en": "New question UI",
+      "zh": "新版提问界面"
+    },
+    "settings.experimental.row.questionComposer.description": {
+      "en": "Answer with a click, a number key or by typing",
+      "zh": "通过单击、数字键或输入来回答问题"
+    },
+    "settings.experimental.row.mcpApps.title": {
+      "en": "MCP Apps",
+      "zh": "MCP 应用"
+    },
+    "settings.experimental.row.mcpApps.description": {
+      "en": "Show the interactive views MCP servers attach to their tools. Changing it reloads this computer's server.",
+      "zh": "显示 MCP 服务器附加到其工具上的交互视图。更改此项会重新加载本机的服务器。"
+    },
+    "settings.experimental.row.mcpApps.overridden": {
+      "en": "OPENCODE_FLAGS or a project's config sets MCP Apps, so this setting has no effect.",
+      "zh": "OPENCODE_FLAGS 或项目配置已设置 MCP 应用，因此此设置不会生效。"
+    },
+    "settings.experimental.row.modelRoles.title": {
+      "en": "Model roles",
+      "zh": "模型角色"
+    },
+    "settings.experimental.row.modelRoles.description": {
+      "en": "Assign specific models to subagents and background tasks on a dedicated Roles page",
+      "zh": "在专门的“角色”页面中为子代理和后台任务分配特定模型"
+    },
+    "settings.experimental.row.tabGroups.title": {
+      "en": "Tab groups",
+      "zh": "标签页分组"
+    },
+    "settings.experimental.row.tabGroups.description": {
+      "en": "Group session tabs in side tabs with inline session search",
+      "zh": "在侧边标签页中将会话标签页分组，并支持内联会话搜索"
+    },
+    "settings.experimental.sidebarOrganize.consolidated": {
+      "en": "Consolidated",
+      "zh": "精简"
+    },
+    "settings.general.row.navigation.title": {
+      "en": "Navigation",
+      "zh": "导航"
+    },
+    "settings.general.row.navigation.description": {
+      "en": "Keep the sessions you're working on as tabs, or see every session in one list.",
+      "zh": "将正在处理的会话保留为标签页，或在单一列表中查看所有会话。"
+    },
+    "settings.general.row.navigation.tabs": {
+      "en": "Tabs",
+      "zh": "标签页"
+    },
+    "settings.general.row.navigation.list": {
+      "en": "List",
+      "zh": "列表"
+    },
+    "settings.general.row.tabPosition.title": {
+      "en": "Tab position",
+      "zh": "标签页位置"
+    },
+    "settings.general.row.tabGrouping.title": {
+      "en": "Group tabs",
+      "zh": "分组标签页"
+    },
+    "settings.general.row.tabGrouping.none": {
+      "en": "None",
+      "zh": "无"
+    },
+    "settings.general.row.tabGrouping.project": {
+      "en": "By project",
+      "zh": "按项目"
+    },
+    "settings.general.row.tabGrouping.server": {
+      "en": "By server",
+      "zh": "按服务器"
+    },
+    "sidebar.sessions": {
+      "en": "Sessions",
+      "zh": "会话"
+    },
+    "tabs.groups.menu": {
+      "en": "Group tabs",
+      "zh": "分组标签页"
+    },
+    "tabs.groups.groupBy": {
+      "en": "Automatic grouping",
+      "zh": "自动分组"
+    },
+    "tabs.groups.mode.none": {
+      "en": "None",
+      "zh": "无"
+    },
+    "tabs.groups.mode.server": {
+      "en": "Server",
+      "zh": "服务器"
+    },
+    "tabs.groups.mode.project": {
+      "en": "Project",
+      "zh": "项目"
+    },
+    "tabs.groups.new": {
+      "en": "New group",
+      "zh": "新建分组"
+    },
+    "tabs.groups.addToGroup": {
+      "en": "Add to group",
+      "zh": "添加到分组"
+    },
+    "tabs.groups.removeFromGroup": {
+      "en": "Remove from group",
+      "zh": "从分组中移除"
+    },
+    "tabs.groups.ungroup": {
+      "en": "Ungroup",
+      "zh": "取消分组"
+    },
+    "tabs.groups.closeGroup": {
+      "en": "Close group",
+      "zh": "关闭分组"
+    },
+    "tabs.groups.name.placeholder": {
+      "en": "Group name",
+      "zh": "分组名称"
+    },
+    "tabs.groups.unnamed": {
+      "en": "Group {{number}}",
+      "zh": "分组 {{number}}"
+    },
+    "navigation.group.unpin": {
+      "en": "Unpin group",
+      "zh": "取消固定分组"
+    },
+    "navigation.group.options": {
+      "en": "Group options",
+      "zh": "分组选项"
+    },
+    "navigation.experiment.title": {
+      "en": "New navigation",
+      "zh": "新版导航"
+    },
+    "navigation.experiment.description": {
+      "en": "Tabs or one customizable sessions list. Replaces the sidebar experiments below.",
+      "zh": "标签页或可自定义的单一会话列表。取代下方的侧边栏实验功能。"
+    },
+    "navigation.page.title": {
+      "en": "Navigation",
+      "zh": "导航"
+    },
+    "navigation.allSessions": {
+      "en": "All sessions",
+      "zh": "所有会话"
+    },
+    "navigation.page.description": {
+      "en": "Choose how you move between sessions",
+      "zh": "选择在会话之间切换的方式"
+    },
+    "navigation.setting.mode.title": {
+      "en": "Layout",
+      "zh": "布局"
+    },
+    "navigation.setting.mode.description": {
+      "en": "Show sessions as tabs or as a list in the sidebar",
+      "zh": "在侧边栏中以标签页或列表显示会话"
+    },
+    "navigation.setting.mode.tabs": {
+      "en": "Tabs",
+      "zh": "标签页"
+    },
+    "navigation.setting.mode.sessions": {
+      "en": "Sessions",
+      "zh": "会话"
+    },
+    "navigation.setting.tabPosition.title": {
+      "en": "Tab position",
+      "zh": "标签页位置"
+    },
+    "navigation.setting.tabPosition.description": {
+      "en": "Choose where tabs appear",
+      "zh": "选择标签页出现的位置"
+    },
+    "navigation.setting.tabPosition.top": {
+      "en": "Top",
+      "zh": "顶部"
+    },
+    "navigation.setting.tabPosition.side": {
+      "en": "Side",
+      "zh": "侧边"
+    },
+    "navigation.setting.groupBy.title": {
+      "en": "Group by",
+      "zh": "分组方式"
+    },
+    "navigation.setting.groupBy.description": {
+      "en": "Choose how sessions are grouped",
+      "zh": "选择会话的分组方式"
+    },
+    "navigation.setting.groupBy.none": {
+      "en": "Don't group",
+      "zh": "不分组"
+    },
+    "navigation.setting.groupBy.status": {
+      "en": "Status",
+      "zh": "状态"
+    },
+    "navigation.setting.groupBy.project": {
+      "en": "Project",
+      "zh": "项目"
+    },
+    "navigation.setting.groupBy.server": {
+      "en": "Server",
+      "zh": "服务器"
+    },
+    "navigation.setting.rowDetails.title": {
+      "en": "Row details",
+      "zh": "行详情"
+    },
+    "navigation.setting.rowDetails.description": {
+      "en": "Choose how much detail each session shows",
+      "zh": "选择每个会话显示的详细程度"
+    },
+    "navigation.setting.rowDetails.compact": {
+      "en": "Compact",
+      "zh": "紧凑"
+    },
+    "navigation.setting.rowDetails.detailed": {
+      "en": "Detailed",
+      "zh": "详细"
+    },
+    "navigation.setting.rowDetails.custom": {
+      "en": "Custom",
+      "zh": "自定义"
+    },
+    "navigation.setting.show.title": {
+      "en": "Sessions to show",
+      "zh": "显示的会话"
+    },
+    "navigation.setting.show.description": {
+      "en": "How far back each group reaches. Sessions that need you and running ones always show",
+      "zh": "每个分组向前追溯的范围。需要你处理的会话和正在运行的会话始终显示"
+    },
+    "navigation.setting.show.day": {
+      "en": "Last 24 hours",
+      "zh": "最近 24 小时"
+    },
+    "navigation.setting.show.week": {
+      "en": "Last 7 days",
+      "zh": "最近 7 天"
+    },
+    "navigation.setting.show.month": {
+      "en": "Last 30 days",
+      "zh": "最近 30 天"
+    },
+    "navigation.setting.show.all": {
+      "en": "All",
+      "zh": "全部"
+    },
+    "navigation.setting.show.custom": {
+      "en": "Custom",
+      "zh": "自定义"
+    },
+    "navigation.setting.show.days": {
+      "en": "Last {{count}} days",
+      "zh": "最近 {{count}} 天"
+    },
+    "navigation.setting.show.days.title": {
+      "en": "Days",
+      "zh": "天数"
+    },
+    "navigation.setting.show.days.unit": {
+      "en": "days",
+      "zh": "天"
+    },
+    "navigation.setting.rowActions.title": {
+      "en": "Row actions",
+      "zh": "行操作"
+    },
+    "navigation.setting.rowActions.description": {
+      "en": "Choose which actions appear when you hover a session",
+      "zh": "选择悬停会话时显示的操作"
+    },
+    "navigation.setting.rowActions.none": {
+      "en": "None",
+      "zh": "无"
+    },
+    "navigation.setting.subagents.title": {
+      "en": "Subagents",
+      "zh": "子代理"
+    },
+    "navigation.setting.subagents.description": {
+      "en": "Show subagent sessions under their parent",
+      "zh": "在父会话下显示子代理会话"
+    },
+    "navigation.setting.archived.title": {
+      "en": "Archived",
+      "zh": "已归档"
+    },
+    "navigation.setting.archived.description": {
+      "en": "Show archived and hidden sessions at the end of the list",
+      "zh": "在列表末尾显示已归档和已隐藏的会话"
+    },
+    "navigation.setting.runningAtBottom.title": {
+      "en": "Running at bottom",
+      "zh": "运行中的会话置于底部"
+    },
+    "navigation.setting.runningAtBottom.description": {
+      "en": "Keep running sessions at the bottom of the list",
+      "zh": "将正在运行的会话保留在列表底部"
+    },
+    "navigation.setting.autoArchive.title": {
+      "en": "Auto-archive",
+      "zh": "自动归档"
+    },
+    "navigation.setting.autoArchive.description": {
+      "en": "Archive sessions with no recent activity. Open sessions are never archived",
+      "zh": "归档近期没有活动的会话。打开的会话永远不会被归档"
+    },
+    "navigation.setting.autoArchive.never": {
+      "en": "Never",
+      "zh": "从不"
+    },
+    "navigation.setting.autoArchive.7": {
+      "en": "After 7 days",
+      "zh": "7 天后"
+    },
+    "navigation.setting.autoArchive.30": {
+      "en": "After 30 days",
+      "zh": "30 天后"
+    },
+    "navigation.rowAction.archive": {
+      "en": "Archive",
+      "zh": "归档"
+    },
+    "navigation.rowAction.pin": {
+      "en": "Pin",
+      "zh": "置顶"
+    },
+    "navigation.rowAction.markRead": {
+      "en": "Mark read",
+      "zh": "标记为已读"
+    },
+    "navigation.rowAction.hideUntilReply": {
+      "en": "Hide until reply",
+      "zh": "隐藏直到回复"
+    },
+    "navigation.rowAction.undo.archive": {
+      "en": "Restore",
+      "zh": "恢复"
+    },
+    "navigation.rowAction.undo.pin": {
+      "en": "Unpin",
+      "zh": "取消置顶"
+    },
+    "navigation.rowAction.undo.markRead": {
+      "en": "Mark unread",
+      "zh": "标记为未读"
+    },
+    "navigation.status.approval": {
+      "en": "Needs approval",
+      "zh": "需要审批"
+    },
+    "navigation.status.question": {
+      "en": "Question",
+      "zh": "待回答"
+    },
+    "navigation.status.working": {
+      "en": "Running",
+      "zh": "运行中"
+    },
+    "navigation.status.failed": {
+      "en": "Failed",
+      "zh": "失败"
+    },
+    "navigation.status.unread": {
+      "en": "Unread",
+      "zh": "未读"
+    },
+    "navigation.status.idle": {
+      "en": "Read",
+      "zh": "已读"
+    },
+    "navigation.section.pinned": {
+      "en": "Pinned",
+      "zh": "已置顶"
+    },
+    "navigation.section.attention": {
+      "en": "Needs you",
+      "zh": "需要你处理"
+    },
+    "navigation.section.running": {
+      "en": "Running",
+      "zh": "运行中"
+    },
+    "navigation.section.markAllRead": {
+      "en": "Mark all as read",
+      "zh": "全部标记为已读"
+    },
+    "navigation.section.markAllUnread": {
+      "en": "Mark all as unread",
+      "zh": "全部标记为未读"
+    },
+    "navigation.section.recent": {
+      "en": "Recent",
+      "zh": "最近"
+    },
+    "navigation.section.archived": {
+      "en": "Archived",
+      "zh": "已归档"
+    },
+    "navigation.section.noProject": {
+      "en": "No project",
+      "zh": "无项目"
+    },
+    "navigation.section.showMore": {
+      "en": "Show more",
+      "zh": "显示更多"
+    },
+    "navigation.section.collapse": {
+      "en": "Collapse {{name}}",
+      "zh": "折叠 {{name}}"
+    },
+    "navigation.section.expand": {
+      "en": "Expand {{name}}",
+      "zh": "展开 {{name}}"
+    },
+    "navigation.tabGroup.add": {
+      "en": "Add to group",
+      "zh": "添加到分组"
+    },
+    "navigation.tabGroup.new": {
+      "en": "New group…",
+      "zh": "新建分组…"
+    },
+    "navigation.tabGroup.remove": {
+      "en": "Remove from group",
+      "zh": "从分组中移除"
+    },
+    "navigation.tabGroup.rename": {
+      "en": "Rename group",
+      "zh": "重命名分组"
+    },
+    "navigation.tabGroup.colorMenu": {
+      "en": "Group color",
+      "zh": "分组颜色"
+    },
+    "navigation.tabGroup.ungroup": {
+      "en": "Ungroup",
+      "zh": "取消分组"
+    },
+    "navigation.tabGroup.name": {
+      "en": "Group name",
+      "zh": "分组名称"
+    },
+    "navigation.tabGroup.unnamed": {
+      "en": "Group {{number}}",
+      "zh": "分组 {{number}}"
+    },
+    "navigation.view.title": {
+      "en": "List options",
+      "zh": "列表选项"
+    },
+    "navigation.view.show": {
+      "en": "Show",
+      "zh": "显示"
+    },
+    "navigation.view.sessions": {
+      "en": "Sessions",
+      "zh": "会话"
+    },
+    "navigation.empty.title": {
+      "en": "No sessions yet",
+      "zh": "还没有会话"
+    },
+    "navigation.empty.description": {
+      "en": "Start a new session to see it here.",
+      "zh": "开始一个新会话后便会显示在这里。"
+    },
+    "navigation.subagents.viewAll": {
+      "en": "View all {{count}}",
+      "zh": "查看全部 {{count}} 个"
+    },
+    "navigation.detached": {
+      "en": "Detached",
+      "zh": "已分离"
+    },
+    "navigation.running.one": {
+      "en": "{{count}} running",
+      "zh": "{{count}} 个运行中"
+    },
+    "navigation.running.other": {
+      "en": "{{count}} running",
+      "zh": "{{count}} 个运行中"
+    },
+    "navigation.setting.rowDetails.edit": {
+      "en": "Edit layout",
+      "zh": "编辑布局"
+    },
+    "navigation.layout.title": {
+      "en": "Row layout",
+      "zh": "行布局"
+    },
+    "navigation.layout.description": {
+      "en": "Drag items between lines, or use an item's menu",
+      "zh": "在行之间拖动项目，或使用项目的菜单"
+    },
+    "navigation.layout.preview": {
+      "en": "Preview",
+      "zh": "预览"
+    },
+    "navigation.layout.reset": {
+      "en": "Reset to default",
+      "zh": "恢复默认"
+    },
+    "navigation.layout.done": {
+      "en": "Done",
+      "zh": "完成"
+    },
+    "navigation.layout.emptyLane": {
+      "en": "Drop items here",
+      "zh": "将项目拖放到此处"
+    },
+    "navigation.layout.emptyLine": {
+      "en": "Empty lines don't show",
+      "zh": "空行不会显示"
+    },
+    "navigation.layout.required": {
+      "en": "Required",
+      "zh": "必需"
+    },
+    "navigation.layout.itemOptions": {
+      "en": "{{item}} options",
+      "zh": "{{item}} 选项"
+    },
+    "navigation.layout.moveLeft": {
+      "en": "Move left",
+      "zh": "左移"
+    },
+    "navigation.layout.moveRight": {
+      "en": "Move right",
+      "zh": "右移"
+    },
+    "navigation.layout.moveTo.line1": {
+      "en": "Move to Line 1",
+      "zh": "移至第 1 行"
+    },
+    "navigation.layout.moveTo.line2": {
+      "en": "Move to Line 2",
+      "zh": "移至第 2 行"
+    },
+    "navigation.layout.moveTo.line3": {
+      "en": "Move to Line 3",
+      "zh": "移至第 3 行"
+    },
+    "navigation.layout.moveTo.hidden": {
+      "en": "Move to Hidden",
+      "zh": "移至隐藏"
+    },
+    "navigation.layout.lane.line1": {
+      "en": "Line 1",
+      "zh": "第 1 行"
+    },
+    "navigation.layout.lane.line2": {
+      "en": "Line 2",
+      "zh": "第 2 行"
+    },
+    "navigation.layout.lane.line3": {
+      "en": "Line 3",
+      "zh": "第 3 行"
+    },
+    "navigation.layout.lane.hidden": {
+      "en": "Hidden",
+      "zh": "已隐藏"
+    },
+    "navigation.layout.form.icon": {
+      "en": "Icon only",
+      "zh": "仅图标"
+    },
+    "navigation.layout.form.name": {
+      "en": "Icon and name",
+      "zh": "图标和名称"
+    },
+    "navigation.layout.form.text": {
+      "en": "Name only",
+      "zh": "仅名称"
+    },
+    "navigation.layout.item.title": {
+      "en": "Title",
+      "zh": "标题"
+    },
+    "navigation.layout.item.time": {
+      "en": "Time",
+      "zh": "时间"
+    },
+    "navigation.layout.item.projectName": {
+      "en": "Project name",
+      "zh": "项目名称"
+    },
+    "navigation.layout.item.branch": {
+      "en": "Branch",
+      "zh": "分支"
+    },
+    "navigation.layout.item.worktree": {
+      "en": "Worktree",
+      "zh": "工作树"
+    },
+    "navigation.layout.item.server": {
+      "en": "Server",
+      "zh": "服务器"
+    },
+    "navigation.layout.item.subagents": {
+      "en": "Running subagents",
+      "zh": "运行中的子代理"
+    },
+    "navigation.layout.moved": {
+      "en": "Moved {{item}} to {{lane}}.",
+      "zh": "已将 {{item}} 移至{{lane}}。"
+    },
+    "navigation.archived.hidden": {
+      "en": "Hidden until reply",
+      "zh": "隐藏直到回复"
+    },
+    "navigation.announce.archived": {
+      "en": "Archived {{title}}.",
+      "zh": "已归档 {{title}}。"
+    },
+    "navigation.announce.restored": {
+      "en": "Restored {{title}}.",
+      "zh": "已恢复 {{title}}。"
+    },
+    "navigation.announce.hidden": {
+      "en": "Hid {{title}} until its next reply.",
+      "zh": "已隐藏 {{title}}，直到下次回复。"
+    },
+    "navigation.announce.pinned": {
+      "en": "Pinned {{title}}.",
+      "zh": "已置顶 {{title}}。"
+    },
+    "navigation.announce.unpinned": {
+      "en": "Unpinned {{title}}.",
+      "zh": "已取消置顶 {{title}}。"
+    },
+    "navigation.announce.markedRead": {
+      "en": "Marked {{title}} read.",
+      "zh": "已将 {{title}} 标记为已读。"
+    },
+    "navigation.announce.markedUnread": {
+      "en": "Marked {{title}} unread.",
+      "zh": "已将 {{title}} 标记为未读。"
+    },
+    "navigation.announce.markedAllRead.one": {
+      "en": "Marked {{count}} session read.",
+      "zh": "已将 {{count}} 个会话标记为已读。"
+    },
+    "navigation.announce.markedAllRead.other": {
+      "en": "Marked {{count}} sessions read.",
+      "zh": "已将 {{count}} 个会话标记为已读。"
+    },
+    "navigation.announce.markedAllUnread.one": {
+      "en": "Marked {{count}} session unread.",
+      "zh": "已将 {{count}} 个会话标记为未读。"
+    },
+    "navigation.announce.markedAllUnread.other": {
+      "en": "Marked {{count}} sessions unread.",
+      "zh": "已将 {{count}} 个会话标记为未读。"
+    },
+    "navigation.announce.autoArchived.one": {
+      "en": "Auto-archived {{count}} session with no activity for {{days}} days.",
+      "zh": "已自动归档 {{count}} 个 {{days}} 天无活动的会话。"
+    },
+    "navigation.announce.autoArchived.other": {
+      "en": "Auto-archived {{count}} sessions with no activity for {{days}} days.",
+      "zh": "已自动归档 {{count}} 个 {{days}} 天无活动的会话。"
+    },
+    "sidebar.recent.view.groupBy": {
+      "en": "Group by",
+      "zh": "分组方式"
+    },
+    "sidebar.recent.view.groupBy.none": {
+      "en": "None",
+      "zh": "无"
+    },
+    "sidebar.recent.view.groupBy.date": {
+      "en": "Date",
+      "zh": "日期"
+    },
+    "sidebar.recent.view.groupBy.status": {
+      "en": "Status",
+      "zh": "状态"
+    },
+    "sidebar.recent.view.groupBy.project": {
+      "en": "Project",
+      "zh": "项目"
+    },
+    "sidebar.recent.view.groupBy.server": {
+      "en": "Server",
+      "zh": "服务器"
+    },
+    "sidebar.recent.view.sortBy": {
+      "en": "Sort by",
+      "zh": "排序方式"
+    },
+    "sidebar.recent.view.sortBy.updated": {
+      "en": "Last updated",
+      "zh": "最后更新"
+    },
+    "sidebar.recent.view.sortBy.created": {
+      "en": "Date created",
+      "zh": "创建日期"
+    },
+    "sidebar.recent.view.sortBy.name": {
+      "en": "Name",
+      "zh": "名称"
+    },
+    "sidebar.recent.view.direction.desc": {
+      "en": "Descending",
+      "zh": "降序"
+    },
+    "sidebar.recent.view.direction.asc": {
+      "en": "Ascending",
+      "zh": "升序"
+    },
+    "sidebar.recent.view.show": {
+      "en": "Show",
+      "zh": "显示"
+    },
+    "sidebar.recent.view.show.metadata": {
+      "en": "Metadata",
+      "zh": "元数据"
+    },
+    "sidebar.recent.view.show.emptyGroups": {
+      "en": "Empty groups",
+      "zh": "空分组"
+    },
+    "sidebar.recent.view.reset": {
+      "en": "Reset to defaults",
+      "zh": "恢复默认"
+    },
+    "sidebar.recent.view.viewAll": {
+      "en": "View all",
+      "zh": "查看全部"
+    },
+    "sidebar.recent.group.date.today": {
+      "en": "Today",
+      "zh": "今天"
+    },
+    "sidebar.recent.group.date.yesterday": {
+      "en": "Yesterday",
+      "zh": "昨天"
+    },
+    "sidebar.recent.group.date.week": {
+      "en": "Last week",
+      "zh": "上周"
+    },
+    "sidebar.recent.group.date.older": {
+      "en": "Older",
+      "zh": "更早"
+    },
+    "sidebar.recent.group.status.attention": {
+      "en": "Needs attention",
+      "zh": "需要注意"
+    },
+    "sidebar.recent.group.status.working": {
+      "en": "Working",
+      "zh": "工作中"
+    },
+    "sidebar.recent.group.status.unread": {
+      "en": "Unread",
+      "zh": "未读"
+    },
+    "sidebar.recent.group.status.read": {
+      "en": "Read",
+      "zh": "已读"
+    },
+    "sidebar.recent.group.project.none": {
+      "en": "No project",
+      "zh": "无项目"
+    },
+    "sidebar.recent.meta.attention": {
+      "en": "Waiting",
+      "zh": "等待中"
+    },
+    "sidebar.recent.meta.working": {
+      "en": "Working",
+      "zh": "工作中"
+    },
+    "tabs.groups.color": {
+      "en": "Group color",
+      "zh": "分组颜色"
+    },
+    "tabs.groups.color.blue": {
+      "en": "Steel",
+      "zh": "钢蓝"
+    },
+    "tabs.groups.color.green": {
+      "en": "Sage",
+      "zh": "鼠尾草绿"
+    },
+    "tabs.groups.color.orange": {
+      "en": "Copper",
+      "zh": "铜橙"
+    },
+    "tabs.groups.color.purple": {
+      "en": "Iris",
+      "zh": "鸢尾紫"
+    },
+    "tabs.groups.color.pink": {
+      "en": "Rose",
+      "zh": "玫瑰粉"
+    },
+    "tabs.groups.color.cyan": {
+      "en": "Teal",
+      "zh": "青蓝"
+    },
+    "tabs.groups.color.gray": {
+      "en": "Zinc",
+      "zh": "锌灰"
+    },
+    "tabs.groups.filter.placeholder": {
+      "en": "Filter tabs",
+      "zh": "筛选标签页"
+    },
+    "settings.plugins.check": {
+      "en": "Check for updates",
+      "zh": "检查更新"
+    },
+    "settings.plugins.checking": {
+      "en": "Checking for updates",
+      "zh": "正在检查更新"
+    },
+    "settings.plugins.update": {
+      "en": "Update",
+      "zh": "更新"
+    },
+    "settings.plugins.updating": {
+      "en": "Updating",
+      "zh": "正在更新"
+    },
+    "settings.plugins.update.label": {
+      "en": "Update {{name}}",
+      "zh": "更新 {{name}}"
+    },
+    "settings.about.notices.openMono": {
+      "en": "The code and terminal font. It is built on Iosevka.",
+      "zh": "代码和终端字体，基于 Iosevka 构建。"
+    },
+    "settings.about.notices.nerdFonts": {
+      "en": "The terminal icons in OpenMono.",
+      "zh": "OpenMono 中的终端图标。"
+    },
+    "settings.helpFeedback": {
+      "en": "Help & feedback",
+      "zh": "帮助与反馈"
+    },
+    "project.browse.title": {
+      "en": "Browse projects",
+      "zh": "浏览项目"
+    },
+    "project.browse.history": {
+      "en": "View session history…",
+      "zh": "查看会话历史…"
+    },
+    "project.browse.back": {
+      "en": "Back to projects",
+      "zh": "返回项目"
+    },
+    "project.browse.newSession": {
+      "en": "New session here",
+      "zh": "在此处新建会话"
+    },
+    "project.browse.partial": {
+      "en": "Some sessions couldn’t be loaded",
+      "zh": "部分会话无法加载"
+    },
+    "settings.timeline.row.wrapCodeBlocks.title": {
+      "en": "Wrap code blocks",
+      "zh": "自动换行代码块"
+    },
+    "settings.timeline.row.wrapCodeBlocks.description": {
+      "en": "Wrap long lines in code blocks instead of scrolling. Each block can still switch on hover",
+      "zh": "对代码块中的长行自动换行而不滚动。每个代码块仍可在悬停时切换"
+    },
+    "settings.appearance.theme.search": {
+      "en": "Search themes",
+      "zh": "搜索主题"
+    },
+    "settings.appearance.theme.clear": {
+      "en": "Clear filter",
+      "zh": "清除筛选"
+    },
+    "settings.general.row.sharedSidePanel.title": {
+      "en": "Keep side panel open across sessions",
+      "zh": "跨会话保持侧面板打开"
+    },
+    "settings.general.row.sharedSidePanel.description": {
+      "en": "Opening or closing it in one session applies to all",
+      "zh": "在一个会话中打开或关闭它会应用于所有会话"
+    },
+    "settings.general.row.questionSubmitKey.title": {
+      "en": "Submit question answers with",
+      "zh": "提交问题答案的按键"
+    },
+    "settings.general.row.questionSubmitKey.description": {
+      "en": "The key that moves to the next question or submits. {{keybind}} selects an answer or starts a new line in your own answer.",
+      "zh": "用于移动到下一个问题或提交的按键。{{keybind}} 用于选择答案或在自定义答案中换行。"
+    },
+    "settings.general.row.smoothScrolling.title": {
+      "en": "Smooth scrolling",
+      "zh": "平滑滚动"
+    },
+    "settings.general.row.smoothScrolling.description": {
+      "en": "Animate mouse-wheel scrolling. Applies after restarting OpenCode",
+      "zh": "为鼠标滚轮滚动添加动画。重启 OpenCode 后生效"
+    },
+    "settings.general.row.keepServiceRunning.title": {
+      "en": "Keep running in the background",
+      "zh": "在后台保持运行"
+    },
+    "settings.general.row.keepServiceRunning.description": {
+      "en": "Keep sessions, terminals and MCP servers going after you quit. Turn off to stop OpenCode, including for the CLI, when the app quits",
+      "zh": "退出后仍保持会话、终端和 MCP 服务器运行。关闭后，应用退出时将停止 OpenCode（包括 CLI）"
+    },
+    "settings.shortcuts.addKey": {
+      "en": "Add a key",
+      "zh": "添加按键"
+    },
+    "settings.providers.account.remove.title": {
+      "en": "Remove {{account}}?",
+      "zh": "移除 {{account}}？"
+    },
+    "settings.providers.account.remove.description": {
+      "en": "{{provider}} will no longer use this account.",
+      "zh": "{{provider}} 将不再使用此账户。"
+    },
+    "settings.providers.account.remove.finalDescription": {
+      "en": "This is your only {{provider}} account, so {{provider}} will be disconnected.",
+      "zh": "这是你唯一的 {{provider}} 账户，因此 {{provider}} 将被断开连接。"
+    },
+    "settings.providers.account.remove.identityDescription": {
+      "en": "This is your {{identity}} sign-in, so every provider and MCP server that uses {{identity}} will be signed out.",
+      "zh": "这是你的 {{identity}} 登录，因此所有使用 {{identity}} 的提供商和 MCP 服务器都将退出登录。"
+    },
+    "settings.providers.disconnect.title": {
+      "en": "Disconnect {{provider}}?",
+      "zh": "断开 {{provider}}？"
+    },
+    "settings.providers.disconnect.description": {
+      "en": "Its saved credentials will be removed and its models will no longer be available.",
+      "zh": "其已保存的凭据将被移除，其模型将不再可用。"
+    },
+    "settings.providers.disconnect.consoleDescription.one": {
+      "en": "Your sign-in will be removed and {{count}} provider from {{workspace}} will no longer be available.",
+      "zh": "你的登录将被移除，来自 {{workspace}} 的 {{count}} 个提供商将不再可用。"
+    },
+    "settings.providers.disconnect.consoleDescription.other": {
+      "en": "Your sign-in will be removed and {{count}} providers from {{workspace}} will no longer be available.",
+      "zh": "你的登录将被移除，来自 {{workspace}} 的 {{count}} 个提供商将不再可用。"
+    },
+    "settings.models.titleModel.title": {
+      "en": "Title generation model",
+      "zh": "标题生成模型"
+    },
+    "settings.models.titleModel.description": {
+      "en": "Model used to generate and regenerate session titles",
+      "zh": "用于生成和重新生成会话标题的模型"
+    },
+    "settings.models.titleModel.automatic": {
+      "en": "Automatic",
+      "zh": "自动"
+    },
+    "settings.models.titleModel.resetLabel": {
+      "en": "Reset title generation model",
+      "zh": "重置标题生成模型"
+    },
+    "settings.roles.title": {
+      "en": "Roles",
+      "zh": "角色"
+    },
+    "settings.roles.description": {
+      "en": "Choose models for subagents and background tasks",
+      "zh": "为子代理和后台任务选择模型"
+    },
+    "settings.roles.section.subagents": {
+      "en": "Subagents",
+      "zh": "子代理"
+    },
+    "settings.roles.section.background": {
+      "en": "Background",
+      "zh": "后台任务"
+    },
+    "settings.roles.sameAsSession": {
+      "en": "Same as session",
+      "zh": "与会话相同"
+    },
+    "settings.roles.subagent.general.title": {
+      "en": "General",
+      "zh": "通用"
+    },
+    "settings.roles.subagent.general.description": {
+      "en": "Model used for the general-purpose subagent",
+      "zh": "用于通用子代理的模型"
+    },
+    "settings.roles.subagent.explore.title": {
+      "en": "Explore",
+      "zh": "探索"
+    },
+    "settings.roles.subagent.explore.description": {
+      "en": "Model used for the codebase exploration subagent",
+      "zh": "用于代码库探索子代理的模型"
+    },
+    "settings.roles.subagent.custom.description": {
+      "en": "Model used for this subagent",
+      "zh": "用于此子代理的模型"
+    },
+    "settings.roles.subagent.selectLabel": {
+      "en": "Model for {{agent}} subagent",
+      "zh": "{{agent}} 子代理的模型"
+    },
+    "settings.roles.subagent.resetLabel": {
+      "en": "Reset {{agent}} subagent model",
+      "zh": "重置 {{agent}} 子代理模型"
+    },
+    "settings.permissions.tool.shell.title": {
+      "en": "Shell",
+      "zh": "终端 Shell"
+    },
+    "settings.permissions.tool.subagent.title": {
+      "en": "Subagent",
+      "zh": "子代理"
+    },
+    "session.copy": {
+      "en": "Copy",
+      "zh": "复制"
+    },
+    "session.copy.id": {
+      "en": "Session ID",
+      "zh": "会话 ID"
+    },
+    "session.copy.title": {
+      "en": "Session title",
+      "zh": "会话标题"
+    },
+    "session.copy.projectID": {
+      "en": "Project ID",
+      "zh": "项目 ID"
+    },
+    "workspace.status.unchecked": {
+      "en": "The project folder is missing, so git can't check this worktree for changes. Everything in it will be deleted.",
+      "zh": "项目文件夹缺失，因此 git 无法检查此工作树中的更改。其中的所有内容都将被删除。"
+    },
+    "deepLink.open.title": {
+      "en": "Open “{{name}}” as a project?",
+      "zh": "将“{{name}}”作为项目打开？"
+    },
+    "deepLink.open.description": {
+      "en": "A link asked OpenCode to open this folder.",
+      "zh": "某个链接请求 OpenCode 打开此文件夹。"
+    },
+    "deepLink.open.folder": {
+      "en": "Folder",
+      "zh": "文件夹"
+    },
+    "deepLink.open.prompt": {
+      "en": "Prompt",
+      "zh": "提示词"
+    },
+    "deepLink.open.warning": {
+      "en": "Opening a folder runs the plugins and settings inside it. Only open folders you trust.",
+      "zh": "打开文件夹会运行其中的插件和设置。请仅打开你信任的文件夹。"
+    },
+    "deepLink.open.button": {
+      "en": "Open project",
+      "zh": "打开项目"
+    },
+    "usage.go.window.rolling": {
+      "en": "5-hour",
+      "zh": "5 小时"
+    },
+    "usage.go.window.weekly": {
+      "en": "Weekly",
+      "zh": "每周"
+    },
+    "usage.go.window.monthly": {
+      "en": "Monthly",
+      "zh": "每月"
+    },
+    "usage.go.meter.label": {
+      "en": "OpenCode Go usage: {{status}}",
+      "zh": "OpenCode Go 用量：{{status}}"
+    },
+    "usage.go.meter.resets": {
+      "en": "Resets {{time}}",
+      "zh": "{{time}} 重置"
+    },
+    "usage.go.viewAll": {
+      "en": "View all usage",
+      "zh": "查看全部用量"
+    },
+    "command.secret.set": {
+      "en": "Set environment secret",
+      "zh": "设置环境密钥"
+    },
+    "command.secret.set.description": {
+      "en": "Store a masked API key or secret for shell commands without entering chat history",
+      "zh": "为 shell 命令存储经过掩码显示的 API 密钥或密钥，不会进入聊天记录"
+    },
+    "settings.tab.secrets": {
+      "en": "Secrets",
+      "zh": "密钥"
+    },
+    "settings.secrets.title": {
+      "en": "Secrets",
+      "zh": "密钥"
+    },
+    "settings.secrets.description": {
+      "en": "Write-only environment variables injected into shell commands and best-effort scrubbed from tool output.",
+      "zh": "只写环境变量，会注入到 shell 命令中，并尽力从工具输出中抹除。"
+    },
+    "settings.secrets.section.global": {
+      "en": "Global secrets",
+      "zh": "全局密钥"
+    },
+    "settings.secrets.section.project": {
+      "en": "Project secrets",
+      "zh": "项目密钥"
+    },
+    "settings.secrets.empty.title": {
+      "en": "No environment secrets yet",
+      "zh": "还没有环境密钥"
+    },
+    "settings.secrets.empty.description": {
+      "en": "Add API keys like ELEVENLABS_API_KEY here or with /secret. Values are write-only and best-effort scrubbed from tool output.",
+      "zh": "在此处或通过 /secret 添加 ELEVENLABS_API_KEY 等 API 密钥。密钥值只写，并会尽力从工具输出中抹除。"
+    },
+    "settings.secrets.action.add": {
+      "en": "Add secret",
+      "zh": "添加密钥"
+    },
+    "settings.secrets.action.save": {
+      "en": "Save secret",
+      "zh": "保存密钥"
+    },
+    "settings.secrets.action.rotate": {
+      "en": "Rotate",
+      "zh": "轮换"
+    },
+    "settings.secrets.action.showValue": {
+      "en": "Show secret value",
+      "zh": "显示密钥值"
+    },
+    "settings.secrets.action.hideValue": {
+      "en": "Hide secret value",
+      "zh": "隐藏密钥值"
+    },
+    "settings.secrets.dialog.addTitle": {
+      "en": "Add environment secret",
+      "zh": "添加环境密钥"
+    },
+    "settings.secrets.dialog.rotateTitle": {
+      "en": "Rotate {{name}}",
+      "zh": "轮换 {{name}}"
+    },
+    "settings.secrets.dialog.description": {
+      "en": "Stored write-only in OpenCode's local database. Injected into shell process.env and best-effort scrubbed from tool output.",
+      "zh": "以只写方式存储在 OpenCode 的本地数据库中。会注入到 shell 的 process.env，并尽力从工具输出中抹除。"
+    },
+    "settings.secrets.field.name.label": {
+      "en": "Variable name",
+      "zh": "变量名"
+    },
+    "settings.secrets.field.value.label": {
+      "en": "Secret value",
+      "zh": "密钥值"
+    },
+    "settings.secrets.field.value.description": {
+      "en": "Stored write-only in OpenCode's local database, never written to opencode.json or chat history.",
+      "zh": "以只写方式存储在 OpenCode 的本地数据库中，绝不会写入 opencode.json 或聊天记录。"
+    },
+    "settings.secrets.field.value.placeholder": {
+      "en": "Paste secret value",
+      "zh": "粘贴密钥值"
+    },
+    "settings.secrets.field.scope.label": {
+      "en": "Scope",
+      "zh": "作用域"
+    },
+    "settings.secrets.field.project.label": {
+      "en": "Project",
+      "zh": "项目"
+    },
+    "settings.secrets.scope.project": {
+      "en": "Project",
+      "zh": "项目"
+    },
+    "settings.secrets.scope.currentProject": {
+      "en": "Current project",
+      "zh": "当前项目"
+    },
+    "settings.secrets.scope.projectDescription": {
+      "en": "Available only in this project (overrides global secret with same name).",
+      "zh": "仅在此项目中可用（会覆盖同名的全局密钥）。"
+    },
+    "settings.secrets.scope.global": {
+      "en": "Global",
+      "zh": "全局"
+    },
+    "settings.secrets.scope.globalDescription": {
+      "en": "Available across all projects on this server.",
+      "zh": "可在此服务器上的所有项目中使用。"
+    },
+    "settings.secrets.updatedAt": {
+      "en": "Updated {{date}}",
+      "zh": "更新于 {{date}}"
+    },
+    "settings.secrets.dock.hint": {
+      "en": "Write-only. Saved directly to OpenCode's secret store; never shared with the model.",
+      "zh": "只写。直接保存到 OpenCode 的密钥存储；绝不会与模型共享。"
+    },
+    "settings.secrets.toast.saved": {
+      "en": "{{name}} saved",
+      "zh": "已保存 {{name}}"
+    },
+    "settings.secrets.toast.rotated": {
+      "en": "{{name}} rotated",
+      "zh": "已轮换 {{name}}"
+    },
+    "settings.secrets.toast.deleted": {
+      "en": "{{name}} deleted",
+      "zh": "已删除 {{name}}"
+    },
+    "settings.secrets.error.invalidName": {
+      "en": "Use uppercase letters, numbers, and underscores (e.g. ELEVENLABS_API_KEY).",
+      "zh": "请使用大写字母、数字和下划线（例如 ELEVENLABS_API_KEY）。"
+    },
+    "settings.secrets.error.emptyValue": {
+      "en": "Enter a secret value.",
+      "zh": "请输入密钥值。"
+    },
+    "settings.secrets.error.missingProject": {
+      "en": "Select a project for project-scoped secrets.",
+      "zh": "请为项目作用域的密钥选择项目。"
+    }
+  },
+  "ui": {
+    "ui.sessionReviewV2.sidebarPosition": {
+      "en": "Sidebar position",
+      "zh": "侧边栏位置"
+    },
+    "ui.sessionReviewV2.sidebarPosition.left": {
+      "en": "Left",
+      "zh": "左侧"
+    },
+    "ui.sessionReviewV2.sidebarPosition.right": {
+      "en": "Right",
+      "zh": "右侧"
+    },
+    "ui.timeline.activity.usedOther": {
+      "en": "used",
+      "zh": "使用了"
+    },
+    "ui.timeline.activity.otherTool": {
+      "en": "tool",
+      "zh": "工具"
+    },
+    "ui.timeline.activity.modelCalls.one": {
+      "en": "{{count}} model call",
+      "zh": "{{count}} 次模型调用"
+    },
+    "ui.timeline.activity.modelCalls.other": {
+      "en": "{{count}} model calls",
+      "zh": "{{count}} 次模型调用"
+    },
+    "ui.timeline.script.title": {
+      "en": "Script",
+      "zh": "脚本"
+    },
+    "ui.timeline.script.backgrounded": {
+      "en": "Running in background",
+      "zh": "正在后台运行"
+    },
+    "ui.timeline.codemode.loadedTools": {
+      "en": "Loaded {{name}} tools",
+      "zh": "已加载 {{name}} 工具"
+    },
+    "ui.timeline.codemode.searchedTools": {
+      "en": "Searched tools",
+      "zh": "已搜索工具"
+    },
+    "ui.timeline.codemode.modelCall": {
+      "en": "Model",
+      "zh": "模型"
+    },
+    "ui.timeline.codemode.called": {
+      "en": "Called",
+      "zh": "已调用"
+    },
+    "ui.timeline.codemode.repeatCount": {
+      "en": "×{{count}}",
+      "zh": "×{{count}}"
+    },
+    "ui.promptInput.attachmentsSection": {
+      "en": "Attachments",
+      "zh": "附件"
+    },
+    "ui.promptInput.chooseSpeed": {
+      "en": "Choose model speed",
+      "zh": "选择模型速度"
+    },
+    "ui.mcpApp.title": {
+      "en": "{{server}} app",
+      "zh": "{{server}} 应用"
+    },
+    "ui.mcpApp.loading": {
+      "en": "Loading app",
+      "zh": "正在加载应用"
+    },
+    "ui.mcpApp.failed": {
+      "en": "Couldn't show the {{server}} app",
+      "zh": "无法显示 {{server}} 应用"
+    },
+    "ui.mcpApp.unsupported": {
+      "en": "The server sent no HTML for this app.",
+      "zh": "服务器未为此应用发送 HTML。"
+    },
+    "ui.mcpApp.retry": {
+      "en": "Retry",
+      "zh": "重试"
+    },
+    "ui.mcpApp.move": {
+      "en": "Move to side panel",
+      "zh": "移至侧面板"
+    },
+    "ui.mcpApp.moved": {
+      "en": "{{server}} app is in the side panel",
+      "zh": "{{server}} 应用已在侧面板中"
+    },
+    "ui.mcpApp.show": {
+      "en": "Show",
+      "zh": "显示"
+    },
+    "ui.mcpApp.return": {
+      "en": "Bring back",
+      "zh": "移回"
+    },
+    "ui.tool.other": {
+      "en": "Tool",
+      "zh": "工具"
+    },
+    "ui.message.wrapLines": {
+      "en": "Wrap lines",
+      "zh": "自动换行"
+    },
+    "ui.message.unwrapLines": {
+      "en": "Don't wrap lines",
+      "zh": "不自动换行"
+    },
+    "ui.sessionTimeline.notice.speedSwitched": {
+      "en": "Switched speed to {{speed}}",
+      "zh": "已切换速度至 {{speed}}"
+    },
+    "ui.sessionTimeline.notice.speedStandard": {
+      "en": "Switched speed to Standard",
+      "zh": "已切换速度至标准"
+    },
+    "ui.markdownMedia.toggle": {
+      "en": "Media for {{files}}",
+      "zh": "{{files}} 的媒体"
+    },
+    "ui.markdownMedia.more": {
+      "en": "Show {{count}} more",
+      "zh": "显示另外 {{count}} 个"
+    },
+    "ui.secret.scope.global": {
+      "en": "Global",
+      "zh": "全局"
+    },
+    "ui.secret.scope.project": {
+      "en": "Project",
+      "zh": "项目"
+    },
+    "ui.secret.card.global": {
+      "en": "Secret · Global",
+      "zh": "密钥 · 全局"
+    },
+    "ui.secret.card.project": {
+      "en": "Secret · Project",
+      "zh": "密钥 · 项目"
+    },
+    "ui.secret.card.tooltip": {
+      "en": "Saved to OpenCode Secrets; removing this chip only detaches it from this message.",
+      "zh": "已保存到 OpenCode 密钥；移除此标签只会将其从本条消息中分离。"
+    },
+    "ui.secret.status.saved": {
+      "en": "Saved · Write-only",
+      "zh": "已保存 · 只写"
+    },
+    "ui.secret.status.alreadySet": {
+      "en": "Already set · Write-only",
+      "zh": "已设置 · 只写"
+    },
+    "ui.secret.status.declined": {
+      "en": "Declined",
+      "zh": "已拒绝"
+    },
+    "ui.secret.status.waiting": {
+      "en": "Waiting for secret…",
+      "zh": "等待密钥…"
+    },
+    "ui.secret.placeholder": {
+      "en": "Paste secret value",
+      "zh": "粘贴密钥值"
+    },
+    "ui.secret.emptyError": {
+      "en": "Enter a secret value",
+      "zh": "请输入密钥值"
+    },
+    "ui.secret.showValue": {
+      "en": "Show secret value",
+      "zh": "显示密钥值"
+    },
+    "ui.secret.hideValue": {
+      "en": "Hide secret value",
+      "zh": "隐藏密钥值"
+    },
+    "ui.secret.save": {
+      "en": "Save",
+      "zh": "保存"
+    },
+    "ui.secret.dismiss": {
+      "en": "Dismiss",
+      "zh": "忽略"
+    },
+    "ui.secret.add": {
+      "en": "Add secret",
+      "zh": "添加密钥"
+    }
+  },
+  "plugins": {
+    "browser": {
+      "external.reveal": {
+        "en": "Show file in folder",
+        "zh": "在文件夹中显示文件"
+      },
+      "command.inspect": {
+        "en": "Comment on part of the browser page",
+        "zh": "为浏览器页面的一部分添加评论"
+      },
+      "command.toggleToolbar": {
+        "en": "Toggle browser toolbar",
+        "zh": "切换浏览器工具栏"
+      },
+      "command.address": {
+        "en": "Go to the browser's address bar",
+        "zh": "转到浏览器地址栏"
+      },
+      "find.open": {
+        "en": "Find in page",
+        "zh": "在页面中查找"
+      },
+      "find.previous": {
+        "en": "Previous match",
+        "zh": "上一个匹配项"
+      },
+      "find.next": {
+        "en": "Next match",
+        "zh": "下一个匹配项"
+      },
+      "find.close": {
+        "en": "Close find bar",
+        "zh": "关闭查找栏"
+      },
+      "find.matches.one": {
+        "en": "{{active}} of {{count}}",
+        "zh": "第 {{active}} 个，共 {{count}} 个"
+      },
+      "find.matches.other": {
+        "en": "{{active}} of {{count}}",
+        "zh": "第 {{active}} 个，共 {{count}} 个"
+      },
+      "address.search": {
+        "en": "Search or enter address",
+        "zh": "搜索或输入地址"
+      },
+      "address.search.web": {
+        "en": "Google Search",
+        "zh": "Google 搜索"
+      },
+      "refused.scheme": {
+        "en": "This link opens another app:",
+        "zh": "此链接将打开其他应用："
+      },
+      "notice.conversation": {
+        "en": "From the conversation",
+        "zh": "来自对话"
+      },
+      "notice.page": {
+        "en": "From this page",
+        "zh": "来自此页面"
+      },
+      "notice.site": {
+        "en": "From the tab at {{site}}",
+        "zh": "来自位于 {{site}} 的标签页"
+      },
+      "link.unavailable": {
+        "en": "The browser isn't available right now. This link was not opened.",
+        "zh": "浏览器目前不可用。此链接未打开。"
+      },
+      "refused.dismiss": {
+        "en": "Dismiss notice",
+        "zh": "忽略提示"
+      },
+      "inspect": {
+        "en": "Comment on part of the page",
+        "zh": "为页面的一部分添加评论"
+      },
+      "inspect.active": {
+        "en": "Click part of the page to comment on it. Press Escape to cancel.",
+        "zh": "单击页面的一部分以添加评论。按 Esc 取消。"
+      },
+      "comment.label": {
+        "en": "Comment on this part of the page",
+        "zh": "评论页面这一部分"
+      },
+      "comment.cancel": {
+        "en": "Cancel comment",
+        "zh": "取消评论"
+      },
+      "comment.submit": {
+        "en": "Add comment",
+        "zh": "添加评论"
+      },
+      "comment.attach": {
+        "en": "Add to session",
+        "zh": "添加到会话"
+      },
+      "comment.send": {
+        "en": "Send comment",
+        "zh": "发送评论"
+      },
+      "comment.steer": {
+        "en": "Steer comment",
+        "zh": "引导评论"
+      },
+      "comment.queue": {
+        "en": "Queue comment",
+        "zh": "排队评论"
+      },
+      "replaced": {
+        "en": "This browser is now open in another OpenCode window.",
+        "zh": "此浏览器现已在另一个 OpenCode 窗口中打开。"
+      },
+      "suspended": {
+        "en": "The browser is paused. Click anywhere to bring it back.",
+        "zh": "浏览器已暂停。单击任意位置即可恢复。"
+      },
+      "home.session": {
+        "en": "From this session",
+        "zh": "来自此会话"
+      },
+      "site.local": {
+        "en": "Local address",
+        "zh": "本地地址"
+      },
+      "site.local.description": {
+        "en": "This page comes from the computer that runs the OpenCode server, not from the internet.",
+        "zh": "此页面来自运行 OpenCode 服务器的计算机，而不是来自互联网。"
+      },
+      "site.network": {
+        "en": "Pages load over the internet connection of {{server}}.",
+        "zh": "页面通过 {{server}} 的互联网连接加载。"
+      },
+      "site.agent": {
+        "en": "Agents you allow can use this page",
+        "zh": "你允许的智能体可以使用此页面"
+      },
+      "site.agent.description": {
+        "en": "They can read the page, fill in forms, and run code on it. The browser permission decides which agents can.",
+        "zh": "它们可以读取页面、填写表单并在其中运行代码。哪些智能体可以使用由浏览器权限决定。"
+      },
+      "page.placeholder": {
+        "en": "Add a note about this page",
+        "zh": "为此页面添加备注"
+      },
+      "external.open": {
+        "en": "Open in default browser",
+        "zh": "在默认浏览器中打开"
+      },
+      "viewport.label": {
+        "en": "Viewport",
+        "zh": "视口"
+      },
+      "viewport.dimensions": {
+        "en": "Viewport dimensions",
+        "zh": "视口尺寸"
+      },
+      "viewport.width": {
+        "en": "Viewport width in CSS pixels",
+        "zh": "视口宽度（CSS 像素）"
+      },
+      "viewport.height": {
+        "en": "Viewport height in CSS pixels",
+        "zh": "视口高度（CSS 像素）"
+      },
+      "viewport.resizeWidth": {
+        "en": "Resize viewport width",
+        "zh": "调整视口宽度"
+      },
+      "viewport.resizeHeight": {
+        "en": "Resize viewport height",
+        "zh": "调整视口高度"
+      },
+      "viewport.rotate": {
+        "en": "Rotate viewport",
+        "zh": "旋转视口"
+      },
+      "viewport.preset": {
+        "en": "Device preset",
+        "zh": "设备预设"
+      },
+      "viewport.responsive": {
+        "en": "Responsive",
+        "zh": "响应式"
+      },
+      "viewport.custom": {
+        "en": "Custom",
+        "zh": "自定义"
+      },
+      "viewport.moreDevices": {
+        "en": "More devices",
+        "zh": "更多设备"
+      },
+      "viewport.device.galaxy-s26": {
+        "en": "Samsung Galaxy S26",
+        "zh": "Samsung Galaxy S26"
+      },
+      "viewport.device.compact-phone": {
+        "en": "Samsung Galaxy A55",
+        "zh": "Samsung Galaxy A55"
+      },
+      "viewport.device.iphone-18-pro": {
+        "en": "iPhone 18 Pro",
+        "zh": "iPhone 18 Pro"
+      },
+      "viewport.device.iphone-se": {
+        "en": "iPhone SE",
+        "zh": "iPhone SE"
+      },
+      "viewport.device.iphone-16": {
+        "en": "iPhone 16",
+        "zh": "iPhone 16"
+      },
+      "viewport.device.iphone-16-pro-max": {
+        "en": "iPhone 17 / 18 Max",
+        "zh": "iPhone 17 / 18 Max"
+      },
+      "viewport.device.iphone-17e": {
+        "en": "iPhone 17e",
+        "zh": "iPhone 17e"
+      },
+      "viewport.device.iphone-duo-closed": {
+        "en": "iPhone Duo (closed)",
+        "zh": "iPhone Duo（折叠）"
+      },
+      "viewport.device.iphone-duo-open": {
+        "en": "iPhone Duo (open)",
+        "zh": "iPhone Duo（展开）"
+      },
+      "viewport.device.pixel-10": {
+        "en": "Pixel 10",
+        "zh": "Pixel 10"
+      },
+      "viewport.device.pixel-9-pro-fold": {
+        "en": "Pixel 9 Pro Fold",
+        "zh": "Pixel 9 Pro Fold"
+      },
+      "viewport.device.ipad-air-11": {
+        "en": "iPad / iPad Air 11″",
+        "zh": "iPad / iPad Air 11″"
+      },
+      "viewport.device.ipad-mini-a20-pro": {
+        "en": "iPad mini",
+        "zh": "iPad mini"
+      },
+      "viewport.device.ipad-pro-13": {
+        "en": "iPad Pro 13",
+        "zh": "iPad Pro 13"
+      },
+      "viewport.device.surface-pro-10": {
+        "en": "Surface Pro 10",
+        "zh": "Surface Pro 10"
+      },
+      "viewport.device.laptop": {
+        "en": "Laptop",
+        "zh": "笔记本电脑"
+      },
+      "viewport.device.desktop": {
+        "en": "Desktop",
+        "zh": "台式机"
+      },
+      "viewport.scale": {
+        "en": "Preview scale",
+        "zh": "预览缩放"
+      },
+      "viewport.fit": {
+        "en": "Fit to pane",
+        "zh": "适应面板"
+      },
+      "viewport.fitPercent": {
+        "en": "Fit - {{percent}}%",
+        "zh": "适应 - {{percent}}%"
+      },
+      "viewport.fitBelowOne": {
+        "en": "Fit - <1%",
+        "zh": "适应 - <1%"
+      },
+      "viewport.invalid": {
+        "en": "Use whole numbers from 1 to 4096 for width and height.",
+        "zh": "宽度和高度请使用 1 到 4096 的整数。"
+      },
+      "viewport.error": {
+        "en": "Couldn’t apply the viewport. Try again.",
+        "zh": "无法应用视口。请重试。"
+      },
+      "viewport.zoomPrompt": {
+        "en": "Reset page zoom to 100% to set a fixed viewport.",
+        "zh": "将页面缩放重置为 100% 以设置固定视口。"
+      },
+      "viewport.zoomExit": {
+        "en": "The page is using the pane size because page zoom changed.",
+        "zh": "页面缩放已更改，因此页面正使用面板大小。"
+      },
+      "viewport.fitFailed": {
+        "en": "Couldn’t fit the preview. Use the pane size or try different dimensions.",
+        "zh": "无法适应预览。请使用面板大小或尝试不同尺寸。"
+      },
+      "history.clear.failed": {
+        "en": "Couldn't clear the history. Try again.",
+        "zh": "无法清除历史记录。请重试。"
+      },
+      "extensions.menu": {
+        "en": "Extensions",
+        "zh": "扩展"
+      },
+      "extensions.manage": {
+        "en": "Manage extensions",
+        "zh": "管理扩展"
+      },
+      "extensions.added": {
+        "en": "Added {{name}}.",
+        "zh": "已添加 {{name}}。"
+      },
+      "extensions.added.partial": {
+        "en": "Added {{name}}. Some of its features don't work here.",
+        "zh": "已添加 {{name}}。它的部分功能在此处不可用。"
+      },
+      "extensions.added.unsupported": {
+        "en": "Added {{name}}. It probably won't work here.",
+        "zh": "已添加 {{name}}。它在此处可能无法正常运行。"
+      },
+      "extensions.unsupported": {
+        "en": "{{name}} probably won't work here.",
+        "zh": "{{name}} 在此处可能无法正常运行。"
+      },
+      "extensions.review": {
+        "en": "{{name}} can do the following. Add it only if you trust it.",
+        "zh": "{{name}} 可以执行以下操作。仅当你信任它时才添加。"
+      },
+      "extensions.access.title": {
+        "en": "It can:",
+        "zh": "它可以："
+      },
+      "extensions.access.allSites": {
+        "en": "Read and change every page you visit",
+        "zh": "读取并更改你访问的每个页面"
+      },
+      "extensions.access.someSites": {
+        "en": "Read and change pages on some sites",
+        "zh": "读取并更改某些网站上的页面"
+      },
+      "extensions.access.cookies": {
+        "en": "See and change your sign-ins",
+        "zh": "查看并更改你的登录信息"
+      },
+      "extensions.access.activity": {
+        "en": "See which pages you visit",
+        "zh": "查看你访问了哪些页面"
+      },
+      "extensions.access.clipboard": {
+        "en": "Read what you copy",
+        "zh": "读取你复制的内容"
+      },
+      "extensions.compat.partial": {
+        "en": "Some features don't work here",
+        "zh": "部分功能在此处不可用"
+      },
+      "extensions.compat.unsupported": {
+        "en": "Not supported",
+        "zh": "不支持"
+      },
+      "extensions.compat.cause.startup": {
+        "en": "Needs unsupported features, so it may stop right away.",
+        "zh": "需要不受支持的功能，因此可能立即停止。"
+      },
+      "extensions.compat.missing": {
+        "en": "Not supported:",
+        "zh": "不支持："
+      },
+      "extensions.compat.feature.network": {
+        "en": "Watching what pages load",
+        "zh": "监视页面加载内容"
+      },
+      "extensions.compat.feature.shortcuts": {
+        "en": "Keyboard shortcuts",
+        "zh": "键盘快捷键"
+      },
+      "extensions.compat.feature.native": {
+        "en": "Connecting to an app on your computer",
+        "zh": "连接到你计算机上的应用"
+      },
+      "extensions.compat.feature.pageSync": {
+        "en": "Its features in web pages, which read synced settings",
+        "zh": "其在网页中的功能（读取同步的设置）"
+      },
+      "extensions.compat.feature.signin": {
+        "en": "Signing in with a browser account",
+        "zh": "使用浏览器账户登录"
+      },
+      "extensions.compat.feature.sidePanel": {
+        "en": "Side panel",
+        "zh": "侧边面板"
+      },
+      "extensions.compat.feature.browserData": {
+        "en": "History, bookmarks, and downloads",
+        "zh": "历史记录、书签和下载"
+      },
+      "extensions.compat.feature.settings": {
+        "en": "Changing browser settings",
+        "zh": "更改浏览器设置"
+      },
+      "extensions.compat.feature.addressBar": {
+        "en": "Shortcuts in the address bar",
+        "zh": "地址栏中的快捷方式"
+      },
+      "extensions.compat.feature.newTab": {
+        "en": "Replacing the new tab page",
+        "zh": "替换新标签页"
+      },
+      "extensions.compat.feature.devtools": {
+        "en": "Developer tools panel",
+        "zh": "开发者工具面板"
+      },
+      "extensions.compat.feature.access": {
+        "en": "Asking for more access",
+        "zh": "申请更多访问权限"
+      },
+      "extensions.compat.feature.userScripts": {
+        "en": "Running your own scripts",
+        "zh": "运行你自己的脚本"
+      },
+      "extensions.compat.feature.other": {
+        "en": "Other browser features",
+        "zh": "其他浏览器功能"
+      },
+      "extensions.failed.manifest": {
+        "en": "This is not a supported extension.",
+        "zh": "这不是受支持的扩展。"
+      },
+      "extensions.failed.download": {
+        "en": "The store did not provide this extension. Check the link.",
+        "zh": "应用商店未提供此扩展。请检查链接。"
+      },
+      "extensions.failed.load": {
+        "en": "The extension could not load: {{message}}",
+        "zh": "无法加载扩展：{{message}}"
+      },
+      "signins.title": {
+        "en": "Bring your sign-ins and history",
+        "zh": "导入你的登录信息和历史记录"
+      },
+      "signins.bar": {
+        "en": "Bring your sign-ins and history from {{browser}}",
+        "zh": "从 {{browser}} 导入登录信息和历史记录"
+      },
+      "signins.import": {
+        "en": "Import from {{browser}}",
+        "zh": "从 {{browser}} 导入"
+      },
+      "signins.action": {
+        "en": "Import",
+        "zh": "导入"
+      },
+      "signins.other": {
+        "en": "Import from another browser",
+        "zh": "从其他浏览器导入"
+      },
+      "signins.more": {
+        "en": "More import options",
+        "zh": "更多导入选项"
+      },
+      "signins.choose": {
+        "en": "Choose sites to import",
+        "zh": "选择要导入的网站"
+      },
+      "signins.dismiss": {
+        "en": "Not now",
+        "zh": "暂不"
+      },
+      "signins.imported.one": {
+        "en": "Imported {{count}} cookie.",
+        "zh": "已导入 {{count}} 个 Cookie。"
+      },
+      "signins.imported.other": {
+        "en": "Imported {{count}} cookies.",
+        "zh": "已导入 {{count}} 个 Cookie。"
+      },
+      "signins.imported.incomplete.one": {
+        "en": "Imported {{count}} cookie, {{omitted}} skipped.",
+        "zh": "已导入 {{count}} 个 Cookie，跳过 {{omitted}} 个。"
+      },
+      "signins.imported.incomplete.other": {
+        "en": "Imported {{count}} cookies, {{omitted}} skipped.",
+        "zh": "已导入 {{count}} 个 Cookie，跳过 {{omitted}} 个。"
+      },
+      "signins.imported.from": {
+        "en": "Imported sign-ins from {{browser}}",
+        "zh": "已从 {{browser}} 导入登录信息"
+      },
+      "signins.imported.history.from": {
+        "en": "Imported sign-ins and history from {{browser}}",
+        "zh": "已从 {{browser}} 导入登录信息和历史记录"
+      },
+      "signins.imported.history.only.from": {
+        "en": "Imported history from {{browser}}",
+        "zh": "已从 {{browser}} 导入历史记录"
+      },
+      "signins.imported.none.from": {
+        "en": "Nothing was imported from {{browser}}.",
+        "zh": "未从 {{browser}} 导入任何内容。"
+      },
+      "signins.imported.partial": {
+        "en": "Imported. Some sites will ask you to sign in again.",
+        "zh": "已导入。部分网站会要求你重新登录。"
+      },
+      "signins.imported.partial.named": {
+        "en": "Imported from {{browser}}. Some sites will ask you to sign in again.",
+        "zh": "已从 {{browser}} 导入。部分网站会要求你重新登录。"
+      },
+      "signins.protected": {
+        "en": "This browser locks its sign-ins from other apps. Sign in here instead.",
+        "zh": "此浏览器会保护其登录信息，阻止其他应用访问。请改为在此处登录。"
+      },
+      "signins.protected.named": {
+        "en": "{{browser}} locks its sign-ins from other apps. Sign in here instead.",
+        "zh": "{{browser}} 会保护其登录信息，阻止其他应用访问。请改为在此处登录。"
+      },
+      "signins.failed.key": {
+        "en": "Access was denied. Try again and allow access when asked.",
+        "zh": "访问被拒绝。请重试，并在询问时允许访问。"
+      },
+      "signins.failed.access": {
+        "en": "Access was denied. On macOS, give OpenCode Full Disk Access to import from Safari.",
+        "zh": "访问被拒绝。在 macOS 上，请授予 OpenCode 完全磁盘访问权限，以便从 Safari 导入。"
+      },
+      "signins.failed.locked": {
+        "en": "Quit this browser and try again.",
+        "zh": "请退出此浏览器后重试。"
+      },
+      "signins.failed.locked.named": {
+        "en": "Quit {{browser}} and try again.",
+        "zh": "请退出 {{browser}} 后重试。"
+      },
+      "signins.failed.read": {
+        "en": "Could not read this browser's data. Close it and try again.",
+        "zh": "无法读取此浏览器的数据。请关闭它后重试。"
+      },
+      "signins.failed.read.file": {
+        "en": "Could not read this file.",
+        "zh": "无法读取此文件。"
+      },
+      "signins.failed.format": {
+        "en": "This is not a cookie file.",
+        "zh": "这不是 Cookie 文件。"
+      },
+      "signins.failed.storage": {
+        "en": "OpenCode cannot save sign-ins on this computer.",
+        "zh": "OpenCode 无法在此计算机上保存登录信息。"
+      },
+      "signins.keychain": {
+        "en": "macOS asks for your password (shown as \"security\") to import {{browser}}'s sign-ins. Choose Allow, not Always Allow, which lets any app read them without asking.",
+        "zh": "macOS 会要求输入密码（显示为“security”）以导入 {{browser}} 的登录信息。请选择“允许”，而不要选择“始终允许”，后者会让任何应用无需询问即可读取。"
+      },
+      "signins.failed.keychain": {
+        "en": "macOS blocked access to {{browser}}'s sign-ins. Try again and choose Allow, not Always Allow.",
+        "zh": "macOS 阻止了对 {{browser}} 登录信息的访问。请重试并选择“允许”，而不要选择“始终允许”。"
+      },
+      "signins.unsaved": {
+        "en": "Sign-ins will not be saved after you quit, and importing is off.",
+        "zh": "退出后登录信息将不会保存，导入功能也已关闭。"
+      },
+      "signins.unsaved.mac": {
+        "en": "Sign-ins will not be saved after you quit, and importing is off. Restart OpenCode and choose Allow when macOS asks.",
+        "zh": "退出后登录信息将不会保存，导入功能也已关闭。请重启 OpenCode，并在 macOS 询问时选择“允许”。"
+      },
+      "settings.title": {
+        "en": "Browser",
+        "zh": "浏览器"
+      },
+      "settings.open": {
+        "en": "Browser settings",
+        "zh": "浏览器设置"
+      },
+      "settings.unavailable": {
+        "en": "The browser is available in the desktop app.",
+        "zh": "浏览器仅在桌面应用中可用。"
+      },
+      "settings.links.title": {
+        "en": "Open links in OpenCode",
+        "zh": "在 OpenCode 中打开链接"
+      },
+      "settings.links.description": {
+        "en": "Hold Shift and click a link to use your default browser",
+        "zh": "按住 Shift 并单击链接可使用默认浏览器"
+      },
+      "settings.remote.title": {
+        "en": "Share sign-ins with remote servers",
+        "zh": "与远程服务器共享登录信息"
+      },
+      "settings.remote.description": {
+        "en": "Only turn on for servers you trust, since they can access your signed‑in sites",
+        "zh": "仅对你信任的服务器开启，因为它们可以访问你已登录的网站"
+      },
+      "settings.import.title": {
+        "en": "Import from another browser",
+        "zh": "从其他浏览器导入"
+      },
+      "settings.import.none": {
+        "en": "No other browser found on this computer",
+        "zh": "此计算机上未找到其他浏览器"
+      },
+      "settings.import.choose": {
+        "en": "Choose sites",
+        "zh": "选择网站"
+      },
+      "sites.profile": {
+        "en": "Browser profile",
+        "zh": "浏览器配置文件"
+      },
+      "sites.every": {
+        "en": "All sites",
+        "zh": "所有网站"
+      },
+      "sites.only": {
+        "en": "Only sites I choose",
+        "zh": "仅我选择的网站"
+      },
+      "import.from": {
+        "en": "From",
+        "zh": "来源"
+      },
+      "import.what": {
+        "en": "Include",
+        "zh": "包含"
+      },
+      "import.sites": {
+        "en": "Sites",
+        "zh": "网站"
+      },
+      "sites.search": {
+        "en": "Search sites",
+        "zh": "搜索网站"
+      },
+      "sites.list": {
+        "en": "Sites",
+        "zh": "网站"
+      },
+      "sites.selected": {
+        "en": "{{selected}} of {{total}} selected",
+        "zh": "已选择 {{selected}} / {{total}}"
+      },
+      "sites.selected.shown": {
+        "en": "{{shown}} shown, {{selected}} selected",
+        "zh": "显示 {{shown}} 个，已选择 {{selected}} 个"
+      },
+      "sites.missing": {
+        "en": "No sign-in for {{site}} was found in {{browser}}.",
+        "zh": "在 {{browser}} 中未找到 {{site}} 的登录信息。"
+      },
+      "sites.all": {
+        "en": "Select all",
+        "zh": "全选"
+      },
+      "sites.none": {
+        "en": "Select none",
+        "zh": "全不选"
+      },
+      "sites.all.shown": {
+        "en": "Select {{count}} shown",
+        "zh": "选择显示的 {{count}} 个"
+      },
+      "sites.none.shown": {
+        "en": "Deselect {{count}} shown",
+        "zh": "取消选择显示的 {{count}} 个"
+      },
+      "sites.loading": {
+        "en": "Reading the sites in {{browser}}…",
+        "zh": "正在读取 {{browser}} 中的网站…"
+      },
+      "sites.empty": {
+        "en": "This profile has no sites to import.",
+        "zh": "此配置文件没有可导入的网站。"
+      },
+      "sites.unmatched": {
+        "en": "No site matches your search.",
+        "zh": "没有与搜索匹配的网站。"
+      },
+      "settings.import.file.title": {
+        "en": "Import cookie file",
+        "zh": "导入 Cookie 文件"
+      },
+      "settings.import.file.description": {
+        "en": "Supports cookies.txt or JSON from browser extensions or Playwright",
+        "zh": "支持来自浏览器扩展或 Playwright 的 cookies.txt 或 JSON"
+      },
+      "settings.import.file.action": {
+        "en": "Choose file",
+        "zh": "选择文件"
+      },
+      "settings.import.file.pick": {
+        "en": "Choose a cookie file",
+        "zh": "选择 Cookie 文件"
+      },
+      "settings.extensions.title": {
+        "en": "Extensions",
+        "zh": "扩展"
+      },
+      "settings.extensions.note": {
+        "en": "Some extensions may not work here yet",
+        "zh": "部分扩展在此处可能尚不可用"
+      },
+      "settings.extensions.add.title": {
+        "en": "Add an extension",
+        "zh": "添加扩展"
+      },
+      "settings.extensions.confirm.title": {
+        "en": "Add \"{{name}}\"?",
+        "zh": "添加“{{name}}”？"
+      },
+      "settings.extensions.add.description": {
+        "en": "Install from the Chrome Web Store, Edge Add-ons, or your other browsers",
+        "zh": "从 Chrome 应用商店、Edge 加载项或其他浏览器安装"
+      },
+      "settings.extensions.dialog.description": {
+        "en": "Extensions run on every page in this browser.",
+        "zh": "扩展会在此浏览器中的每个页面上运行。"
+      },
+      "settings.extensions.store.label": {
+        "en": "Link to the extension",
+        "zh": "扩展链接"
+      },
+      "settings.extensions.store.placeholder": {
+        "en": "Paste a Chrome Web Store or Edge Add-ons link",
+        "zh": "粘贴 Chrome 应用商店或 Edge 加载项链接"
+      },
+      "settings.extensions.add": {
+        "en": "Add",
+        "zh": "添加"
+      },
+      "settings.extensions.anyway": {
+        "en": "Add anyway",
+        "zh": "仍然添加"
+      },
+      "settings.extensions.added": {
+        "en": "Added",
+        "zh": "已添加"
+      },
+      "settings.extensions.browser.from": {
+        "en": "From",
+        "zh": "来源"
+      },
+      "settings.extensions.browser.list": {
+        "en": "Extensions in {{browser}}",
+        "zh": "{{browser}} 中的扩展"
+      },
+      "settings.extensions.browser.unsupported": {
+        "en": "Won't work in OpenCode",
+        "zh": "在 OpenCode 中无法使用"
+      },
+      "settings.extensions.browser.select": {
+        "en": "Browser profile",
+        "zh": "浏览器配置文件"
+      },
+      "settings.extensions.browser.empty": {
+        "en": "This browser has no extensions",
+        "zh": "此浏览器没有扩展"
+      },
+      "settings.extensions.folder.action": {
+        "en": "Load from folder",
+        "zh": "从文件夹加载"
+      },
+      "settings.extensions.folder.pick": {
+        "en": "Choose an extension folder",
+        "zh": "选择扩展文件夹"
+      },
+      "settings.extensions.done": {
+        "en": "Done",
+        "zh": "完成"
+      },
+      "settings.extensions.remove": {
+        "en": "Remove {{name}}",
+        "zh": "移除 {{name}}"
+      },
+      "settings.extensions.enable": {
+        "en": "Turn on {{name}}",
+        "zh": "启用 {{name}}"
+      },
+      "settings.data.title": {
+        "en": "Browser data",
+        "zh": "浏览器数据"
+      },
+      "settings.cookies.title": {
+        "en": "Cookies and site data",
+        "zh": "Cookie 和网站数据"
+      },
+      "settings.cookies.count.one": {
+        "en": "{{count}} cookie. Sign-ins are shared across sessions",
+        "zh": "{{count}} 个 Cookie。登录信息在各会话间共享"
+      },
+      "settings.cookies.count.other": {
+        "en": "{{count}} cookies. Sign-ins are shared across sessions",
+        "zh": "{{count}} 个 Cookie。登录信息在各会话间共享"
+      },
+      "settings.cookies.clear": {
+        "en": "Clear browsing data",
+        "zh": "清除浏览数据"
+      },
+      "settings.cleared": {
+        "en": "Cleared browsing data.",
+        "zh": "已清除浏览数据。"
+      },
+      "settings.cleared.history": {
+        "en": "Cleared sign-ins and site data, but history could not be cleared.",
+        "zh": "已清除登录信息和网站数据，但无法清除历史记录。"
+      },
+      "settings.clear.confirm.title": {
+        "en": "Clear browsing data?",
+        "zh": "清除浏览数据？"
+      },
+      "settings.clear.confirm.description": {
+        "en": "This signs you out of all sites and deletes history in OpenCode, leaving your other browsers untouched.",
+        "zh": "这将使你退出所有网站，并删除 OpenCode 中的历史记录，不会影响你的其他浏览器。"
+      },
+      "settings.clear.confirm.action": {
+        "en": "Clear data",
+        "zh": "清除数据"
+      },
+      "menu.back": {
+        "en": "Back",
+        "zh": "返回"
+      },
+      "menu.forward": {
+        "en": "Forward",
+        "zh": "前进"
+      },
+      "menu.reload": {
+        "en": "Reload",
+        "zh": "重新加载"
+      },
+      "menu.hardReload": {
+        "en": "Reload without saved files",
+        "zh": "忽略已保存文件重新加载"
+      },
+      "site.clearCache": {
+        "en": "Clear saved files for this site",
+        "zh": "清除此网站已保存的文件"
+      },
+      "menu.openLink": {
+        "en": "Open link in new tab",
+        "zh": "在新标签页中打开链接"
+      },
+      "menu.external": {
+        "en": "Open link in default browser",
+        "zh": "在默认浏览器中打开链接"
+      },
+      "menu.openPage": {
+        "en": "Open in default browser",
+        "zh": "在默认浏览器中打开"
+      },
+      "menu.pageUnavailable": {
+        "en": "This page can't open in your default browser",
+        "zh": "无法在默认浏览器中打开此页面"
+      },
+      "menu.privateAddress": {
+        "en": "This address only works in OpenCode's browser.",
+        "zh": "此地址只能在 OpenCode 的浏览器中使用。"
+      },
+      "settings.agentPages.title": {
+        "en": "Open browser automatically",
+        "zh": "自动打开浏览器"
+      },
+      "settings.agentPages.description": {
+        "en": "Show the tab when the agent opens a page or file for you",
+        "zh": "智能体为你打开页面或文件时显示标签页"
+      },
+      "tab.activity": {
+        "en": "The agent used this tab",
+        "zh": "智能体使用了此标签页"
+      },
+      "menu.failed": {
+        "en": "Couldn't open this page in your default browser.",
+        "zh": "无法在默认浏览器中打开此页面。"
+      },
+      "menu.copyLink": {
+        "en": "Copy link address",
+        "zh": "复制链接地址"
+      },
+      "menu.openImage": {
+        "en": "Open image in new tab",
+        "zh": "在新标签页中打开图片"
+      },
+      "menu.saveImage": {
+        "en": "Save image as…",
+        "zh": "图片另存为…"
+      },
+      "menu.copyImage": {
+        "en": "Copy image",
+        "zh": "复制图片"
+      },
+      "menu.copyImageAddress": {
+        "en": "Copy image address",
+        "zh": "复制图片地址"
+      },
+      "menu.cut": {
+        "en": "Cut",
+        "zh": "剪切"
+      },
+      "menu.copy": {
+        "en": "Copy",
+        "zh": "复制"
+      },
+      "menu.paste": {
+        "en": "Paste",
+        "zh": "粘贴"
+      },
+      "menu.pastePlain": {
+        "en": "Paste as plain text",
+        "zh": "粘贴为纯文本"
+      },
+      "menu.selectAll": {
+        "en": "Select all",
+        "zh": "全选"
+      },
+      "menu.addWord": {
+        "en": "Add to dictionary",
+        "zh": "添加到词典"
+      },
+      "menu.spellcheck": {
+        "en": "Check spelling",
+        "zh": "拼写检查"
+      },
+      "menu.languages": {
+        "en": "Spellcheck languages",
+        "zh": "拼写检查语言"
+      },
+      "refused.popup": {
+        "en": "Pop-up blocked",
+        "zh": "弹出窗口已被阻止"
+      },
+      "refused.open": {
+        "en": "Open",
+        "zh": "打开"
+      },
+      "refused.passkey": {
+        "en": "Passkeys and security keys don't work here yet. Sign in another way, or bring your sign-in from another browser.",
+        "zh": "通行密钥和安全密钥在此处尚不可用。请改用其他方式登录，或从其他浏览器导入登录信息。"
+      },
+      "refused.passkey.off": {
+        "en": "Passkeys are off in this tab because the agent used it. They work in a new tab.",
+        "zh": "由于智能体使用了此标签页，通行密钥已在此标签页中关闭。它们在新标签页中可用。"
+      },
+      "refused.passkey.import": {
+        "en": "Import sign-in",
+        "zh": "导入登录信息"
+      },
+      "refused.passkey.newTab": {
+        "en": "Open in new tab",
+        "zh": "在新标签页中打开"
+      },
+      "preview.source": {
+        "en": "Show the file's code",
+        "zh": "显示文件代码"
+      },
+      "preview.verificationUnavailable": {
+        "en": "File previews and transfers are unavailable in this build because file verification could not be loaded.",
+        "zh": "此版本无法使用文件预览和传输，因为无法加载文件验证。"
+      },
+      "preview.workspace": {
+        "en": "File on the server",
+        "zh": "服务器上的文件"
+      },
+      "preview.offline": {
+        "en": "The server is disconnected. Reconnect to see this preview.",
+        "zh": "服务器已断开连接。请重新连接以查看此预览。"
+      },
+      "artifact.unavailable": {
+        "en": "The artifact cannot be opened right now. Check the server connection and try again.",
+        "zh": "当前无法打开此产物。请检查服务器连接后重试。"
+      },
+      "preview.restricted": {
+        "en": "This page tried to load files it is not allowed to read.",
+        "zh": "此页面尝试加载它无权读取的文件。"
+      },
+      "prompt.waiting.one": {
+        "en": "{{count}} more waiting",
+        "zh": "还有 {{count}} 条在等待"
+      },
+      "prompt.waiting.other": {
+        "en": "{{count}} more waiting",
+        "zh": "还有 {{count}} 条在等待"
+      },
+      "prompt.tab": {
+        "en": "Waiting for you",
+        "zh": "等待你处理"
+      },
+      "prompt.ok": {
+        "en": "OK",
+        "zh": "确定"
+      },
+      "prompt.cancel": {
+        "en": "Cancel",
+        "zh": "取消"
+      },
+      "prompt.dismiss": {
+        "en": "Not now",
+        "zh": "暂不"
+      },
+      "prompt.value": {
+        "en": "Your answer",
+        "zh": "你的回答"
+      },
+      "prompt.site.web": {
+        "en": "{{host}} says",
+        "zh": "{{host}} 显示"
+      },
+      "prompt.site.embedded": {
+        "en": "An embedded page at {{host}} says",
+        "zh": "{{host}} 中的内嵌页面显示"
+      },
+      "prompt.site.file": {
+        "en": "This file says",
+        "zh": "此文件显示"
+      },
+      "prompt.site.page": {
+        "en": "This page says",
+        "zh": "此页面显示"
+      },
+      "prompt.site.embedded.page": {
+        "en": "An embedded page says",
+        "zh": "内嵌页面显示"
+      },
+      "prompt.stop": {
+        "en": "Stop this page from showing more messages",
+        "zh": "阻止此页面再显示消息"
+      },
+      "prompt.leave.title": {
+        "en": "Leave site?",
+        "zh": "离开此网站？"
+      },
+      "prompt.leave.description": {
+        "en": "Changes you made may not be saved.",
+        "zh": "你所做的更改可能不会保存。"
+      },
+      "prompt.leave.leave": {
+        "en": "Leave",
+        "zh": "离开"
+      },
+      "prompt.leave.stay": {
+        "en": "Stay",
+        "zh": "留下"
+      },
+      "prompt.auth.title": {
+        "en": "Sign in to {{host}}",
+        "zh": "登录到 {{host}}"
+      },
+      "prompt.auth.realm": {
+        "en": "The site says: “{{realm}}”",
+        "zh": "网站提示：“{{realm}}”"
+      },
+      "prompt.auth.failed": {
+        "en": "The site did not accept that user name and password.",
+        "zh": "网站不接受该用户名和密码。"
+      },
+      "prompt.auth.username": {
+        "en": "User name",
+        "zh": "用户名"
+      },
+      "prompt.auth.password": {
+        "en": "Password",
+        "zh": "密码"
+      },
+      "prompt.auth.submit": {
+        "en": "Sign in",
+        "zh": "登录"
+      },
+      "prompt.permission.label": {
+        "en": "Site permission request",
+        "zh": "网站权限请求"
+      },
+      "prompt.permission.web.camera": {
+        "en": "{{host}} wants to use your camera.",
+        "zh": "{{host}} 希望使用你的摄像头。"
+      },
+      "prompt.permission.web.microphone": {
+        "en": "{{host}} wants to use your microphone.",
+        "zh": "{{host}} 希望使用你的麦克风。"
+      },
+      "prompt.permission.web.camera-microphone": {
+        "en": "{{host}} wants to use your camera and microphone.",
+        "zh": "{{host}} 希望使用你的摄像头和麦克风。"
+      },
+      "prompt.permission.web.location": {
+        "en": "{{host}} wants to know your location.",
+        "zh": "{{host}} 希望获取你的位置信息。"
+      },
+      "prompt.permission.web.notifications": {
+        "en": "{{host}} wants to show notifications.",
+        "zh": "{{host}} 希望显示通知。"
+      },
+      "prompt.permission.web.clipboard-read": {
+        "en": "{{host}} wants to see text and images you copy.",
+        "zh": "{{host}} 希望查看你复制的文本和图片。"
+      },
+      "prompt.permission.file.camera": {
+        "en": "This file wants to use your camera.",
+        "zh": "此文件希望使用你的摄像头。"
+      },
+      "prompt.permission.file.microphone": {
+        "en": "This file wants to use your microphone.",
+        "zh": "此文件希望使用你的麦克风。"
+      },
+      "prompt.permission.file.camera-microphone": {
+        "en": "This file wants to use your camera and microphone.",
+        "zh": "此文件希望使用你的摄像头和麦克风。"
+      },
+      "prompt.permission.file.location": {
+        "en": "This file wants to know your location.",
+        "zh": "此文件希望获取你的位置信息。"
+      },
+      "prompt.permission.file.notifications": {
+        "en": "This file wants to show notifications.",
+        "zh": "此文件希望显示通知。"
+      },
+      "prompt.permission.file.clipboard-read": {
+        "en": "This file wants to see text and images you copy.",
+        "zh": "此文件希望查看你复制的文本和图片。"
+      },
+      "prompt.permission.never": {
+        "en": "Never allow",
+        "zh": "永不允许"
+      },
+      "prompt.permission.block": {
+        "en": "Block",
+        "zh": "阻止"
+      },
+      "prompt.permission.once": {
+        "en": "Allow this time",
+        "zh": "仅本次允许"
+      },
+      "prompt.permission.always": {
+        "en": "Always allow",
+        "zh": "始终允许"
+      },
+      "prompt.permission.session": {
+        "en": "Allow until you quit OpenCode",
+        "zh": "在退出 OpenCode 前允许"
+      },
+      "prompt.permission.agent": {
+        "en": "The agent is working in this tab. Your answer applies this one time.",
+        "zh": "智能体正在此标签页中工作。你的回答仅对此一次生效。"
+      },
+      "prompt.permission.system": {
+        "en": "If you allow this, macOS then asks whether OpenCode may use it.",
+        "zh": "如果你允许，macOS 随后会询问是否允许 OpenCode 使用它。"
+      },
+      "prompt.system.camera.win32": {
+        "en": "Windows blocks the camera for apps. Turn on camera access in Settings > Privacy & security > Camera.",
+        "zh": "Windows 阻止了应用使用摄像头。请在“设置 > 隐私和安全性 > 相机”中开启相机访问权限。"
+      },
+      "prompt.system.microphone.win32": {
+        "en": "Windows blocks the microphone for apps. Turn on microphone access in Settings > Privacy & security > Microphone.",
+        "zh": "Windows 阻止了应用使用麦克风。请在“设置 > 隐私和安全性 > 麦克风”中开启麦克风访问权限。"
+      },
+      "prompt.system.camera.darwin": {
+        "en": "macOS blocks the camera for OpenCode. Turn it on in System Settings > Privacy & Security > Camera.",
+        "zh": "macOS 阻止了 OpenCode 使用摄像头。请在“系统设置 > 隐私与安全性 > 摄像头”中开启。"
+      },
+      "prompt.system.microphone.darwin": {
+        "en": "macOS blocks the microphone for OpenCode. Turn it on in System Settings > Privacy & Security > Microphone.",
+        "zh": "macOS 阻止了 OpenCode 使用麦克风。请在“系统设置 > 隐私与安全性 > 麦克风”中开启。"
+      },
+      "prompt.system.camera.other": {
+        "en": "The system did not let OpenCode use the camera.",
+        "zh": "系统不允许 OpenCode 使用摄像头。"
+      },
+      "prompt.system.microphone.other": {
+        "en": "The system did not let OpenCode use the microphone.",
+        "zh": "系统不允许 OpenCode 使用麦克风。"
+      },
+      "settings.sites.title": {
+        "en": "Site permissions",
+        "zh": "网站权限"
+      },
+      "settings.sites.note": {
+        "en": "Agent and remote server tabs ask again. Clearing browsing data keeps saved permissions.",
+        "zh": "智能体和远程服务器标签页会再次询问。清除浏览数据会保留已保存的权限。"
+      },
+      "settings.sites.none": {
+        "en": "No saved permissions",
+        "zh": "没有已保存的权限"
+      },
+      "settings.sites.allow": {
+        "en": "Allowed",
+        "zh": "已允许"
+      },
+      "settings.sites.block": {
+        "en": "Blocked",
+        "zh": "已阻止"
+      },
+      "settings.sites.setting": {
+        "en": "{{permission}} on {{site}}",
+        "zh": "{{site}} 的{{permission}}权限"
+      },
+      "settings.sites.remove": {
+        "en": "Forget {{permission}} on {{site}}",
+        "zh": "忘记 {{site}} 的{{permission}}权限"
+      },
+      "settings.sites.permission.camera": {
+        "en": "Camera",
+        "zh": "摄像头"
+      },
+      "settings.sites.permission.microphone": {
+        "en": "Microphone",
+        "zh": "麦克风"
+      },
+      "settings.sites.permission.location": {
+        "en": "Location",
+        "zh": "位置"
+      },
+      "settings.sites.permission.notifications": {
+        "en": "Notifications",
+        "zh": "通知"
+      },
+      "settings.sites.permission.clipboard-read": {
+        "en": "Clipboard",
+        "zh": "剪贴板"
+      },
+      "extensions.failed.collision": {
+        "en": "This extension clashes with one you already added. Nothing was replaced.",
+        "zh": "此扩展与你已添加的某个扩展冲突。未替换任何内容。"
+      },
+      "settings.extensions.changed": {
+        "en": "This extension changed. Add it again to review and run it.",
+        "zh": "此扩展已更改。请再次添加以审查并运行它。"
+      },
+      "settings.extensions.replaces": {
+        "en": "Replaces the installed copy of {{name}} and keeps its data.",
+        "zh": "替换已安装的 {{name}} 副本并保留其数据。"
+      },
+      "extensions.failed.expired": {
+        "en": "This review is no longer current. Add the extension again to review it.",
+        "zh": "此审查已过期。请再次添加扩展以重新审查。"
+      },
+      "extensions.notification.title": {
+        "en": "Extension: {{name}}",
+        "zh": "扩展：{{name}}"
+      },
+      "review.source.chrome": {
+        "en": "From the Chrome Web Store, exactly as the store published it.",
+        "zh": "来自 Chrome 应用商店，与应用商店发布的完全一致。"
+      },
+      "review.source.edge": {
+        "en": "From Edge Add-ons, exactly as the store published it.",
+        "zh": "来自 Edge 加载项，与应用商店发布的完全一致。"
+      },
+      "review.source.browser": {
+        "en": "Copied from another browser. No store checked this copy.",
+        "zh": "复制自其他浏览器。没有应用商店检查过此副本。"
+      },
+      "review.source.folder": {
+        "en": "From a folder on this computer. No store checked this copy.",
+        "zh": "来自此计算机上的文件夹。没有应用商店检查过此副本。"
+      },
+      "review.profile": {
+        "en": "{{source}} ({{profile}})",
+        "zh": "{{source}}（{{profile}}）"
+      },
+      "review.sites": {
+        "en": "On these sites:",
+        "zh": "在这些网站上："
+      },
+      "review.allSites": {
+        "en": "On all websites",
+        "zh": "在所有网站上"
+      },
+      "review.changeSites": {
+        "en": "Read and change the pages you visit",
+        "zh": "读取并更改你访问的页面"
+      },
+      "review.new": {
+        "en": "It now also wants to:",
+        "zh": "它现在还希望："
+      },
+      "review.moreSites": {
+        "en": "Read and change more pages",
+        "zh": "读取并更改更多页面"
+      },
+      "review.morePermissions": {
+        "en": "Use more browser features",
+        "zh": "使用更多浏览器功能"
+      },
+      "review.more.one": {
+        "en": "and {{count}} more",
+        "zh": "以及另外 {{count}} 项"
+      },
+      "review.more.other": {
+        "en": "and {{count}} more",
+        "zh": "以及另外 {{count}} 项"
+      },
+      "review.less": {
+        "en": "Show fewer",
+        "zh": "收起"
+      },
+      "review.details": {
+        "en": "Details",
+        "zh": "详情"
+      },
+      "review.id": {
+        "en": "Extension ID",
+        "zh": "扩展 ID"
+      },
+      "review.origin": {
+        "en": "Source",
+        "zh": "来源"
+      },
+      "review.patterns": {
+        "en": "Site patterns",
+        "zh": "网站匹配模式"
+      },
+      "review.permissions": {
+        "en": "Browser permissions",
+        "zh": "浏览器权限"
+      },
+      "review.partial": {
+        "en": "Partly supported",
+        "zh": "部分支持"
+      },
+      "review.noSites": {
+        "en": "Doesn't ask to read any website",
+        "zh": "不请求读取任何网站"
+      },
+      "review.otherSites": {
+        "en": "See the list of sites below",
+        "zh": "查看下方网站列表"
+      },
+      "artifact.missing": {
+        "en": "This artifact is not available on this session’s server.",
+        "zh": "此会话的服务器上没有此产物。"
+      },
+      "restore.outside": {
+        "en": "This file is now outside the session’s workspace. Open a file in the current workspace instead.",
+        "zh": "此文件现在位于会话工作区之外。请改为打开当前工作区中的文件。"
+      },
+      "restore.refused": {
+        "en": "This saved address is no longer allowed in this session.",
+        "zh": "此会话已不再允许该已保存的地址。"
+      },
+      "failed.unreachable.title": {
+        "en": "This site can't be reached",
+        "zh": "无法访问此网站"
+      },
+      "failed.unreachable.description": {
+        "en": "Check the address for typing mistakes. If it is right, the site may be down.",
+        "zh": "请检查地址是否有拼写错误。如果地址正确，该网站可能已宕机。"
+      },
+      "failed.offline.title": {
+        "en": "You're offline",
+        "zh": "你已离线"
+      },
+      "failed.offline.description": {
+        "en": "Check your internet connection, then reload.",
+        "zh": "请检查你的互联网连接，然后重新加载。"
+      },
+      "failed.slow.title": {
+        "en": "This site took too long to respond",
+        "zh": "此网站响应时间过长"
+      },
+      "failed.slow.description": {
+        "en": "It may be busy. Wait a moment, then reload.",
+        "zh": "它可能正忙。请稍等片刻，然后重新加载。"
+      },
+      "failed.insecure.title": {
+        "en": "This connection isn't secure",
+        "zh": "此连接不安全"
+      },
+      "failed.insecure.description": {
+        "en": "The site's security certificate could not be checked, so the page was not opened. This keeps your information safe.",
+        "zh": "无法检查该网站的安全证书，因此页面未打开。这样可以保护你的信息安全。"
+      },
+      "failed.redirects.title": {
+        "en": "This site redirected too many times",
+        "zh": "此网站重定向次数过多"
+      },
+      "failed.redirects.description": {
+        "en": "The site kept sending you somewhere else. Try again later.",
+        "zh": "该网站不断将你转到其他地方。请稍后重试。"
+      },
+      "failed.blocked.title": {
+        "en": "This page was blocked",
+        "zh": "此页面已被阻止"
+      },
+      "failed.blocked.description": {
+        "en": "OpenCode or one of your extensions stopped this page from loading.",
+        "zh": "OpenCode 或你的某个扩展阻止了此页面加载。"
+      },
+      "failed.crashed.title": {
+        "en": "This page stopped working",
+        "zh": "此页面已停止工作"
+      },
+      "failed.crashed.description": {
+        "en": "Reload to open it again.",
+        "zh": "重新加载以再次打开它。"
+      },
+      "failed.generic.title": {
+        "en": "This page couldn't load",
+        "zh": "此页面无法加载"
+      },
+      "failed.generic.description": {
+        "en": "Reload to try again.",
+        "zh": "重新加载以重试。"
+      },
+      "failed.unavailable.title": {
+        "en": "This page can't be shown",
+        "zh": "无法显示此页面"
+      },
+      "failed.command.open": {
+        "en": "Couldn't open that page.",
+        "zh": "无法打开该页面。"
+      },
+      "failed.command.newTab": {
+        "en": "Couldn't open a new tab.",
+        "zh": "无法打开新标签页。"
+      },
+      "failed.command.reload": {
+        "en": "Couldn't reload this page.",
+        "zh": "无法重新加载此页面。"
+      },
+      "failed.command.back": {
+        "en": "Couldn't go back.",
+        "zh": "无法后退。"
+      },
+      "failed.command.forward": {
+        "en": "Couldn't go forward.",
+        "zh": "无法前进。"
+      },
+      "failed.command.stop": {
+        "en": "Couldn't stop this page. Try again.",
+        "zh": "无法停止此页面。请重试。"
+      },
+      "failed.command.close": {
+        "en": "Couldn't close this tab. Try again.",
+        "zh": "无法关闭此标签页。请重试。"
+      },
+      "failed.command.focus": {
+        "en": "Couldn't switch to that tab. Try again.",
+        "zh": "无法切换到该标签页。请重试。"
+      },
+      "failed.command.other": {
+        "en": "Something went wrong in the browser. Try again.",
+        "zh": "浏览器中出现了问题。请重试。"
+      },
+      "failed.command.description": {
+        "en": "The problem is in OpenCode, not on the site.",
+        "zh": "问题出在 OpenCode，而不是网站上。"
+      },
+      "menu.actionFailed": {
+        "en": "Couldn't do that. Try again.",
+        "zh": "无法执行该操作。请重试。"
+      },
+      "download.failed": {
+        "en": "Couldn't save this download. Try again.",
+        "zh": "无法保存此下载。请重试。"
+      },
+      "find.failed": {
+        "en": "Couldn't search this page. Try again.",
+        "zh": "无法搜索此页面。请重试。"
+      },
+      "prompt.failed": {
+        "en": "Couldn't send your answer. Try again.",
+        "zh": "无法发送你的回答。请重试。"
+      },
+      "link.copyFailed": {
+        "en": "Couldn't copy the link.",
+        "zh": "无法复制链接。"
+      },
+      "link.failed": {
+        "en": "Couldn't open this link. Try again.",
+        "zh": "无法打开此链接。请重试。"
+      },
+      "site.clearFailed": {
+        "en": "Couldn't clear this site's data. Try again.",
+        "zh": "无法清除此网站的数据。请重试。"
+      },
+      "site.cookies.failed": {
+        "en": "Could not read site data.",
+        "zh": "无法读取网站数据。"
+      },
+      "site.clearCache.description": {
+        "en": "You stay signed in.",
+        "zh": "你会保持登录状态。"
+      },
+      "refused.failed": {
+        "en": "Couldn't do that. Try again.",
+        "zh": "无法执行该操作。请重试。"
+      },
+      "model.failed": {
+        "en": "The browser couldn't open",
+        "zh": "无法打开浏览器"
+      },
+      "settings.sites.failed": {
+        "en": "Couldn't save this change. Try again.",
+        "zh": "无法保存此更改。请重试。"
+      },
+      "settings.failed.import": {
+        "en": "Couldn't import. Try again.",
+        "zh": "无法导入。请重试。"
+      },
+      "settings.failed.install": {
+        "en": "Couldn't add this extension. Try again.",
+        "zh": "无法添加此扩展。请重试。"
+      },
+      "settings.failed.extension": {
+        "en": "Couldn't change this extension. Try again.",
+        "zh": "无法更改此扩展。请重试。"
+      },
+      "settings.failed.clear": {
+        "en": "Couldn't clear browsing data. Try again.",
+        "zh": "无法清除浏览数据。请重试。"
+      },
+      "sites.failed": {
+        "en": "Couldn't read the sites in this browser.",
+        "zh": "无法读取此浏览器中的网站。"
+      },
+      "site.settings": {
+        "en": "Site settings",
+        "zh": "网站设置"
+      },
+      "site.back": {
+        "en": "Back",
+        "zh": "返回"
+      },
+      "import.signins": {
+        "en": "Sign-ins",
+        "zh": "登录信息"
+      },
+      "import.history": {
+        "en": "Browsing history",
+        "zh": "浏览历史记录"
+      },
+      "import.some.one": {
+        "en": "Import {{number}} site",
+        "zh": "导入 {{number}} 个网站"
+      },
+      "import.some.other": {
+        "en": "Import {{number}} sites",
+        "zh": "导入 {{number}} 个网站"
+      },
+      "settings.import.open": {
+        "en": "Import",
+        "zh": "导入"
+      },
+      "settings.advanced": {
+        "en": "Advanced",
+        "zh": "高级"
+      },
+      "settings.advanced.summary": {
+        "en": "Remote servers, site permissions, browsing data, cookie file",
+        "zh": "远程服务器、网站权限、浏览数据、Cookie 文件"
+      },
+      "review.works": {
+        "en": "Works here",
+        "zh": "在此处可用"
+      },
+      "review.summary.allSites": {
+        "en": "Can read and change every website you visit.",
+        "zh": "可以读取并更改你访问的每个网站。"
+      },
+      "review.summary.someSites": {
+        "en": "Can read and change pages on some sites.",
+        "zh": "可以读取并更改某些网站上的页面。"
+      },
+      "review.summary.cookies": {
+        "en": "Can see and change your sign-ins.",
+        "zh": "可以查看并更改你的登录信息。"
+      },
+      "review.summary.activity": {
+        "en": "Can see which pages you visit.",
+        "zh": "可以查看你访问了哪些页面。"
+      },
+      "review.summary.clipboard": {
+        "en": "Can read what you copy.",
+        "zh": "可以读取你复制的内容。"
+      },
+      "review.summary.none": {
+        "en": "Doesn't ask to read your pages.",
+        "zh": "不请求读取你的页面。"
+      },
+      "review.summary.more": {
+        "en": "It can do more: see Details.",
+        "zh": "它还能做更多：查看详情。"
+      },
+      "menu.more": {
+        "en": "More tools",
+        "zh": "更多工具"
+      },
+      "zoom.label": {
+        "en": "Zoom",
+        "zh": "缩放"
+      },
+      "site.secure.description": {
+        "en": "Information you send to this site stays private.",
+        "zh": "你发送到此网站的信息会保持私密。"
+      },
+      "site.cache": {
+        "en": "Saved files",
+        "zh": "已保存的文件"
+      }
+    },
+    "btw": {
+      "command.title": {
+        "en": "Ask a side question",
+        "zh": "提出附带问题"
+      },
+      "command.description": {
+        "en": "Get a one-shot answer without adding to the conversation",
+        "zh": "获得一次性回答，不会添加到对话中"
+      },
+      "tab.title": {
+        "en": "/btw",
+        "zh": "/btw"
+      },
+      "tab.unread": {
+        "en": "New answer",
+        "zh": "新回答"
+      },
+      "question.required": {
+        "en": "Add a question after /btw",
+        "zh": "请在 /btw 后添加问题"
+      },
+      "error": {
+        "en": "Couldn’t answer that question",
+        "zh": "无法回答该问题"
+      },
+      "error.empty": {
+        "en": "The model replied without any text.",
+        "zh": "模型未回复任何文本。"
+      },
+      "retry": {
+        "en": "Retry",
+        "zh": "重试"
+      },
+      "copy": {
+        "en": "Copy answer",
+        "zh": "复制回答"
+      }
+    },
+    "file": {
+      "tab.activity": {
+        "en": "Agent activity",
+        "zh": "智能体活动"
+      },
+      "open.app.windowsTerminal": {
+        "en": "Windows Terminal",
+        "zh": "Windows 终端"
+      },
+      "preview.unavailable": {
+        "en": "Can't open this workspace file in the browser pane. Check the browser plugin and try again.",
+        "zh": "无法在浏览器面板中打开此工作区文件。请检查浏览器插件后重试。"
+      },
+      "preview.outside": {
+        "en": "This HTML file is outside this session's workspace and cannot open in the browser pane.",
+        "zh": "此 HTML 文件位于此会话的工作区之外，无法在浏览器面板中打开。"
+      },
+      "comment.send": {
+        "en": "Send comment",
+        "zh": "发送评论"
+      },
+      "comment.steer": {
+        "en": "Steer comment",
+        "zh": "引导评论"
+      },
+      "comment.queue": {
+        "en": "Queue comment",
+        "zh": "排队评论"
+      }
+    },
+    "goal": {
+      "active": {
+        "en": "Following goal",
+        "zh": "正在执行目标"
+      },
+      "paused": {
+        "en": "Goal paused",
+        "zh": "目标已暂停"
+      },
+      "reached": {
+        "en": "Goal reached",
+        "zh": "目标已达成"
+      },
+      "statusActive": {
+        "en": "Active",
+        "zh": "进行中"
+      },
+      "statusPaused": {
+        "en": "Paused",
+        "zh": "已暂停"
+      },
+      "statusFinished": {
+        "en": "Finished",
+        "zh": "已完成"
+      },
+      "pause": {
+        "en": "Pause",
+        "zh": "暂停"
+      },
+      "resume": {
+        "en": "Resume",
+        "zh": "恢复"
+      },
+      "clear": {
+        "en": "Clear",
+        "zh": "清除"
+      },
+      "dismiss": {
+        "en": "Dismiss",
+        "zh": "忽略"
+      }
+    },
+    "mcp-app": {
+      "tab.title": {
+        "en": "{{server}} app",
+        "zh": "{{server}} 应用"
+      }
+    },
+    "microsoft-office": {
+      "pages.one": {
+        "en": "{{count}} page",
+        "zh": "{{count}} 个页面"
+      },
+      "pages.other": {
+        "en": "{{count}} pages",
+        "zh": "{{count}} 个页面"
+      },
+      "slides.one": {
+        "en": "{{count}} slide",
+        "zh": "{{count}} 张幻灯片"
+      },
+      "slides.other": {
+        "en": "{{count}} slides",
+        "zh": "{{count}} 张幻灯片"
+      },
+      "sheets.one": {
+        "en": "{{count}} sheet",
+        "zh": "{{count}} 个工作表"
+      },
+      "sheets.other": {
+        "en": "{{count}} sheets",
+        "zh": "{{count}} 个工作表"
+      },
+      "page": {
+        "en": "Page {{number}}",
+        "zh": "第 {{number}} 页"
+      },
+      "slide": {
+        "en": "Slide {{number}}",
+        "zh": "第 {{number}} 张幻灯片"
+      },
+      "hiddenSlide": {
+        "en": "Hidden slide",
+        "zh": "隐藏的幻灯片"
+      },
+      "slideFailed": {
+        "en": "This slide could not be shown",
+        "zh": "无法显示此幻灯片"
+      },
+      "speakerNotes": {
+        "en": "Speaker notes",
+        "zh": "演讲者备注"
+      },
+      "document.pageFailed": {
+        "en": "This page could not be shown",
+        "zh": "无法显示此页面"
+      },
+      "document.layoutFailed": {
+        "en": "The rest of this document could not be laid out",
+        "zh": "无法排版本文档的其余部分"
+      },
+      "sheet.copyTooLarge": {
+        "en": "The selection is too large to copy",
+        "zh": "所选内容过大，无法复制"
+      },
+      "sheet.copyFailed": {
+        "en": "The cells could not be copied",
+        "zh": "无法复制这些单元格"
+      },
+      "sheet.openFailed": {
+        "en": "This sheet could not be opened",
+        "zh": "无法打开此工作表"
+      },
+      "sheet.paintFailed": {
+        "en": "This part of the sheet could not be shown",
+        "zh": "无法显示工作表的这一部分"
+      },
+      "sheet.tabs": {
+        "en": "Sheets",
+        "zh": "工作表"
+      },
+      "problem.compound": {
+        "en": "This file is password-protected or saved in an older Office format.",
+        "zh": "此文件受密码保护，或保存为较旧的 Office 格式。"
+      },
+      "problem.format": {
+        "en": "This file is not a valid Office document.",
+        "zh": "此文件不是有效的 Office 文档。"
+      }
+    },
+    "pairing": {
+      "command.title": {
+        "en": "Pair device",
+        "zh": "配对设备"
+      },
+      "title": {
+        "en": "Pairing",
+        "zh": "配对"
+      },
+      "description": {
+        "en": "Connect another device to this machine's OpenCode server.",
+        "zh": "将另一台设备连接到此计算机的 OpenCode 服务器。"
+      },
+      "pair.title": {
+        "en": "Pair a device",
+        "zh": "配对设备"
+      },
+      "pair.description": {
+        "en": "Connect a phone, tablet, or another computer from anywhere through an end-to-end encrypted tunnel.",
+        "zh": "通过端到端加密隧道，从任何位置连接手机、平板或其他计算机。"
+      },
+      "pair.open": {
+        "en": "Pair device",
+        "zh": "配对设备"
+      },
+      "pair.unavailable": {
+        "en": "Pairing is unavailable right now.",
+        "zh": "配对功能目前不可用。"
+      },
+      "dialog.description": {
+        "en": "Scan the code with the OpenCode app on another device, or copy the link.",
+        "zh": "使用另一台设备上的 OpenCode 应用扫描二维码，或复制链接。"
+      },
+      "remote.title": {
+        "en": "Remote access",
+        "zh": "远程访问"
+      },
+      "remote.description": {
+        "en": "Paired devices reach this computer's OpenCode server over the internet. Turning it off disconnects them until you pair them again.",
+        "zh": "已配对的设备可通过互联网访问此计算机的 OpenCode 服务器。关闭后将断开连接，直到你再次配对。"
+      },
+      "remote.error": {
+        "en": "Could not update remote access. Try again.",
+        "zh": "无法更新远程访问设置。请重试。"
+      },
+      "setup.title": {
+        "en": "Setting up remote access…",
+        "zh": "正在设置远程访问…"
+      },
+      "setup.description": {
+        "en": "This can take a minute.",
+        "zh": "这可能需要一分钟。"
+      },
+      "setup.error": {
+        "en": "Could not set up remote access.",
+        "zh": "无法设置远程访问。"
+      },
+      "retry": {
+        "en": "Try again",
+        "zh": "重试"
+      },
+      "screenActive.title": {
+        "en": "Keep screen active",
+        "zh": "保持屏幕活跃"
+      },
+      "screenActive.description": {
+        "en": "Prevent this computer’s display from sleeping while OpenCode is running.",
+        "zh": "在 OpenCode 运行时防止此计算机的显示器休眠。"
+      },
+      "screenActive.error": {
+        "en": "Could not update the screen activity setting. Try again.",
+        "zh": "无法更新屏幕活跃设置。请重试。"
+      },
+      "qr": {
+        "en": "Pairing QR code",
+        "zh": "配对二维码"
+      },
+      "copyLink": {
+        "en": "Copy link",
+        "zh": "复制链接"
+      },
+      "copy.error": {
+        "en": "Could not copy pairing details. Try again.",
+        "zh": "无法复制配对信息。请重试。"
+      },
+      "error": {
+        "en": "Could not update pairing details. Try again.",
+        "zh": "无法更新配对信息。请重试。"
+      },
+      "expires": {
+        "en": "Expires in {{time}}",
+        "zh": "{{time}} 后过期"
+      },
+      "refresh": {
+        "en": "Refresh",
+        "zh": "刷新"
+      },
+      "edit": {
+        "en": "Edit",
+        "zh": "编辑"
+      },
+      "address.label": {
+        "en": "Pairing address",
+        "zh": "配对地址"
+      },
+      "address.placeholder": {
+        "en": "https://computer.example.com",
+        "zh": "https://computer.example.com"
+      },
+      "address.invalid": {
+        "en": "Enter an HTTPS address without a user name, password, query, or fragment.",
+        "zh": "请输入不含用户名、密码、查询参数或片段的 HTTPS 地址。"
+      },
+      "address.save": {
+        "en": "Save",
+        "zh": "保存"
+      },
+      "address.use": {
+        "en": "Use an address",
+        "zh": "使用地址"
+      }
+    },
+    "review": {
+      "sidebar.noChanges": {
+        "en": "No changed files. Use Open file to browse the workspace.",
+        "zh": "没有更改的文件。使用“打开文件”浏览工作区。"
+      },
+      "sidebar.unavailable": {
+        "en": "The file list is unavailable.",
+        "zh": "文件列表不可用。"
+      },
+      "comment.send": {
+        "en": "Send comment",
+        "zh": "发送评论"
+      },
+      "comment.steer": {
+        "en": "Steer comment",
+        "zh": "引导评论"
+      },
+      "comment.queue": {
+        "en": "Queue comment",
+        "zh": "排队评论"
+      }
+    },
+    "sources": {
+      "tab.count": {
+        "en": "Sources · {{count}}",
+        "zh": "来源 · {{count}}"
+      }
+    },
+    "terminal": {
+      "link.confirm": {
+        "en": "Open this terminal link?",
+        "zh": "打开此终端链接？"
+      },
+      "link.open": {
+        "en": "Open link",
+        "zh": "打开链接"
+      }
+    },
+    "updater": {
+      "action.unavailable": {
+        "en": "Updates unavailable",
+        "zh": "更新不可用"
+      },
+      "autoCheck.title": {
+        "en": "Check for updates automatically",
+        "zh": "自动检查更新"
+      },
+      "autoCheck.description": {
+        "en": "Check when OpenCode starts and every 10 minutes while it runs",
+        "zh": "在 OpenCode 启动时以及运行期间每 10 分钟检查一次"
+      },
+      "installOnQuit.title": {
+        "en": "Install updates on quit",
+        "zh": "退出时安装更新"
+      },
+      "installOnQuit.description": {
+        "en": "Automatically install downloaded updates when you quit OpenCode",
+        "zh": "退出 OpenCode 时自动安装已下载的更新"
+      },
+      "installOnQuit.pendingMac": {
+        "en": "The downloaded update will still install on this quit; future updates will not.",
+        "zh": "已下载的更新仍会在此次退出时安装；之后的更新将不会自动安装。"
+      },
+      "check.unavailable": {
+        "en": "This build is updated outside OpenCode, for example by your package manager.",
+        "zh": "此版本由 OpenCode 外部更新，例如通过你的包管理器。"
+      }
+    }
+  },
+  "supplements": [
+    {
+      "en": "Loaded",
+      "zh": "已加载",
+      "reason": "Composed UI fragment: ui.timeline.codemode.loadedTools is split around a marker into separate text nodes (before namespace)."
+    },
+    {
+      "en": "tools",
+      "zh": "工具",
+      "reason": "Composed UI fragment: ui.timeline.codemode.loadedTools is split around a marker into separate text nodes (after namespace)."
+    },
+    {
+      "en": "All speeds · {{keys}}",
+      "zh": "所有速度 · {{keys}}",
+      "reason": "Composed aria-label/title: model.presets.speeds + shortcut suffix (\" · \" + keys)."
+    },
+    {
+      "en": "Searched tools {{query}}",
+      "zh": "已搜索工具 {{query}}",
+      "reason": "Composed aria-label: ui.timeline.codemode.searchedTools + \" \" + search query."
+    }
+  ]
+}
